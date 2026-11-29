@@ -15,7 +15,7 @@ Any static file server will do (`python -m http.server` from this folder, for in
 per load for Babylon.js 7.54.3 (read from the Babylon CDN; the version is pinned on purpose).
 
 The first screen is a title over a film (a slow push in over the sea toward Angaia, `Assets/UI/title.mp4`, with a still picture of it under it, `title.jpg`): any key, a click or a tap goes on to the menu, which has **New game**, **Continue** (the most recent save) or any slot. Both play the title theme. *Return to title* in the pause menu comes back to the first screen, and Esc in the menu does too. The game saves by itself
-(the *Autosave* slot) when a quest moves or something is picked up, and you can save to three slots from the pause menu.
+(the *Autosave* slot) when a quest moves or something is picked up, and from the pause menu you can make as many saves as you like (*System*, *New save*), and load, overwrite or delete any of them; overwriting or deleting asks first. On the title screen, **Del** deletes the save under the cursor (it asks first).
 Saves are kept by the browser, so they stay on the machine and the address you played on.
 
 | | Desktop | Headset |
@@ -57,7 +57,7 @@ On a Quest the page starts with the tree and terrain ranges at half and the pict
 
 - **Inventory.** Abilities and things you carry. Select an ability and press **1** to put it on the left mouse button, **2** for the right, **3** to
   clear it; what is on each button is shown on the screen while you play. Select a Moonapple and press Enter to eat it.
-- **Log.** One tab with two sections: *Quests* (open and completed, with each objective's progress) and *Defeated* (everything you have brought down: how many, and when the first
+- **Log.** One tab with two sub-tabs, changed with **1** and **2** (or Enter on the top line): *Quests* (open and completed, with each objective's progress; **Enter** on one marks it as the quest you are following, and where it wants you next, a pin with its name, shows on the map; one at a time) and the *Bestiary* (everything you have brought down: how many, and when the first and last, with the creature itself, animated, turning in the panel).
   and the most recent fell).
 - **Map.** The island, you on it, and the places you have found. Select one and press Enter to **fast travel** there.
 - **People.** Walk up to someone (a prompt appears) and press R. They speak in text and, where the browser has voices, aloud;

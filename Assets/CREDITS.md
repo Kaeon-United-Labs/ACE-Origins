@@ -6,8 +6,9 @@ Everything the game loads is a real file in this folder. Where it came from:
 
 | Assets | Source | Licence |
 |---|---|---|
-| Terrain textures: `grass_*` (forrest_ground_01), `dirt_*` (forest_ground_04), `rock_*` (aerial_rocks_02), `sand_*` (aerial_beach_01), `snow_*` (snow_02) | [Poly Haven](https://polyhaven.com) | CC0 |
+| Terrain textures: `dirt_*` (forest_ground_04), `rock_*` (cliff_side, a little desaturated and compressed: `Tools/process-ground.mjs`), `sand_*` (aerial_beach_01), `snow_*` (snow_02) | [Poly Haven](https://polyhaven.com) | CC0 |
 | Sky: `Sky/sky_*.jpg` (cube faces made from the HDRI *kloofendal_48d_partly_cloudy_puresky*) | Poly Haven, Greg Zaal | CC0 |
+| `Textures/grass_*` (the meadow) and `Models/Flora/grass_*` (the modelled grass) | drawn and generated for this game (`Tools/process-ground.mjs`, `Tools/process-grass.mjs`) | the project's own |
 | Tree foliage and bark: the sprig and bark textures of *fir_tree_01* and *pine_tree_01*, used on generated tree geometry | Poly Haven, Rob Tuytel and Rico Cilliers | CC0 |
 | `Models/boulder_*`, `Models/cliff_a`, `Models/fort` | Poly Haven models *namaqualand_boulder_02*, *namaqualand_boulder_03*, *rock_face_01*, *modular_fort_01*, reduced in polygon count | CC0 |
 | `Models/apple`, `Models/firepit`, `Models/shard` | Poly Haven models *food_apple_01*, *stone_fire_pit* and *stone_01*, reduced in polygon count | CC0 |
