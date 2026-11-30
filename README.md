@@ -87,7 +87,7 @@ Health recovers if you are left alone for a few seconds. If you fall you wake at
 | `ACE Origins.json` | the game: world, player, people, items, monsters, projectiles, effects, HUD, menus, audio, and the script that runs a frame |
 | `Assets/` | textures, models, sky, terrain data, the map, sounds. See `Assets/CREDITS.md` |
 | `Engine/` | a copy of the ACE engine (`ace.js`, `aceOperators.js`, `aceWorld.js`), copied from `../Docs/Resource/ACE/Code/Engine/Core/Babylon` by the build |
-| `Source/` | the game's scripts, as ordinary JavaScript files. The build inlines them into the document. `game.js` is the adventure (modes, saving, quests, conversations), `menu.js` draws it |
+| `Source/` | the game's scripts, as ordinary JavaScript files. The build puts each in the document as a script component of its own (`frame_game`, `frame_npcs`, and so on, run in that order each frame), with `prelude.js` as a *helper* script whose code is in front of all of them (reading and patching the document, vectors). They take the document as a structure and answer with a patch, and what one says to a later one, without its being part of the game, is in the entity `scratch`. `game.js` is the adventure (modes, saving, quests, conversations), `menu.js` draws it |
 | `Tools/defs.mjs` | **the content of the game as data**: every item, ability, quest and line of dialogue. Add to it to add to the game |
 | `Tools/` | the pipeline that produces everything above. `npm run all` rebuilds from scratch; `npm run build` only re-assembles the document. `adv-*.mjs` (`test`, `flow`, `combat`, `kill`, `sea`, `fort`, `town`, `sage`, `float`, `building`, `map`, `save`, `load`) play the systems through a real browser |
 | `index.html` | the page |
