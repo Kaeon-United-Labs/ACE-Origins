@@ -14,3 +14,17 @@ https://creativecommons.org/publicdomain/zero/1.0/
 If you want to credit me just say:
 Animated Monsters by Quaternius
 https://www.patreon.com/quaternius
+
+
+-------------------------------------------------------
+Dragon.glb and Bat.glb are not Quaternius's. They were made from:
+
+Low Poly Dragon (Dragon2) by bocdagla
+https://bocdagla.itch.io/low-poly-dragon
+Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+
+Flying Bat by GreyFrogGames, (c) 2024
+https://greyfroggames.itch.io/flying-bat-character
+Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+
+Both were changed (reduced in size and detail, colours set, animations renamed, scaled).

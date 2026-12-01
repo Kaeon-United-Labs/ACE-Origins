@@ -1,6 +1,6 @@
 # ACE Origins — Build
 
-An open-world adventure tech demo for the later, open-universe *ACE of Angaia*, written as an
+An open-world adventure tech demo, written as an
 [ACE](../Docs/Resource/ACE/README.md) document: `ACE Origins.json` and the files in `Assets/`. This folder is the whole game.
 
 ## Playing it
@@ -14,7 +14,7 @@ node serve.mjs       # then open http://localhost:8080/
 Any static file server will do (`python -m http.server` from this folder, for instance). The page needs the internet once
 per load for Babylon.js 7.54.3 (read from the Babylon CDN; the version is pinned on purpose).
 
-The first screen is a title over a film (a slow push in over the sea toward Angaia, `Assets/UI/title.mp4`, with a still picture of it under it, `title.jpg`): any key, a click or a tap goes on to the menu, which has **New game**, **Continue** (the most recent save) or any slot. Both play the title theme. *Return to title* in the pause menu comes back to the first screen, and Esc in the menu does too. The game saves by itself
+The first screen is a title over a film (a slow push in over the sea toward Atlys, `Assets/UI/title.mp4`, with a still picture of it under it, `title.jpg`): any key, a click or a tap goes on to the menu, which has **New game**, **Continue** (the most recent save) or any slot. Both play the title theme. *Return to title* in the pause menu comes back to the first screen, and Esc in the menu does too. The game saves by itself
 (the *Autosave* slot) when a quest moves or something is picked up, and from the pause menu you can make as many saves as you like (*System*, *New save*), and load, overwrite or delete any of them; overwriting or deleting asks first. On the title screen, **Del** deletes the save under the cursor (it asks first).
 Saves are kept by the browser, so they stay on the machine and the address you played on.
 
