@@ -28,3 +28,5 @@ https://greyfroggames.itch.io/flying-bat-character
 Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
 
 Both were changed (reduced in size and detail, colours set, animations renamed, scaled).
+
+The three dragons used in the game (Wyrm.glb, Warden.glb and Exzar.glb) are Dragon.glb with the colours of its four by four palette picture changed (Tools/process-dragons.mjs); they are adaptations of the same CC BY 4.0 work and are credited in the same way.

@@ -23,6 +23,15 @@
 
 		<script>
 
+			/* A package that the document names by a location (ACE Liberty 2.7) is a file beside the page. */
+			ace.resolve = location => fetch(location).then(response => {
+
+				if(!response.ok)
+					throw new Error("HTTP " + response.status);
+
+				return response.json();
+			});
+
 			fetch("ACE Origins.json").then(response => response.json()).then(scene => {
 				ace.run("#stage", scene);
 			});
