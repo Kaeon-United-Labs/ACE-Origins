@@ -56243,7 +56243,7 @@
 						"arch": [
 							{
 								"id": "ember",
-								"loc": "Islands/ember.json",
+								"loc": "Assets/Data/ember.json",
 								"c": [
 									-14500,
 									-14500
@@ -56254,7 +56254,7 @@
 							},
 							{
 								"id": "tide",
-								"loc": "Islands/tide.json",
+								"loc": "Assets/Data/tide.json",
 								"c": [
 									14500,
 									14500
@@ -56265,7 +56265,7 @@
 							},
 							{
 								"id": "stone",
-								"loc": "Islands/stone.json",
+								"loc": "Assets/Data/stone.json",
 								"c": [
 									-14500,
 									14500
@@ -56276,7 +56276,7 @@
 							},
 							{
 								"id": "gale",
-								"loc": "Islands/gale.json",
+								"loc": "Assets/Data/gale.json",
 								"c": [
 									14500,
 									-14500
