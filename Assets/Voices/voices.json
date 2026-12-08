@@ -400,33 +400,33 @@
 				"1": {
 					"text": "You touched it! Did you hear it hum? I swear it sang my name.",
 					"file": "voice_pip_1.mp3",
-					"seconds": 3.92
+					"seconds": 5.15
 				},
 				"2": {
 					"text": "Maren will want to know. She always does.",
 					"file": "voice_pip_2.mp3",
-					"seconds": 2.74
+					"seconds": 3
 				},
 				"3": {
 					"text": "Oh! A flier! I have never seen anyone leave the ground and come back on purpose.",
 					"file": "voice_pip_3.mp3",
-					"seconds": 4.79
+					"seconds": 6.03
 				},
 				"4": {
 					"text": "I came to listen to the Moon Stone. It hums, you know, if you stand close enough.",
 					"file": "voice_pip_4.mp3",
-					"seconds": 5.29
+					"seconds": 5.15
 				},
 				"5": {
 					"text": "Go on, touch it. Just do not blame me if your hair stands on end.",
 					"file": "voice_pip_5.mp3",
-					"seconds": 3.67
+					"seconds": 4.91
 				}
 			},
 			"name": "Pip",
-			"voice": "Determined_Man +10 semitones",
-			"voiceNote": "a boy of about nine: a man's voice of MiniMax raised ten semitones (no preset voice is a child)",
-			"model": "fal-ai/minimax/speech-2.8-hd"
+			"voice": "Eve",
+			"voiceNote": "a young woman, energetic and happy: no voice that is a child could be had, and one raised in pitch was a chipmunk",
+			"model": "elevenlabs/v4-tts"
 		},
 		"wren": {
 			"lines": {
