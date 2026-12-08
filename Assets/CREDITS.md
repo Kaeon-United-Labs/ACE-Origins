@@ -14,6 +14,7 @@ Everything the game loads is a real file in this folder. Where it came from:
 | `Models/apple`, `Models/firepit`, `Models/shard` | Poly Haven models *food_apple_01*, *stone_fire_pit* and *stone_01*, reduced in polygon count | CC0 |
 | `Monsters/*` (skeleton, slime; the dragon and bat are now below) | *Animated Monster Pack* by [Quaternius](https://www.patreon.com/quaternius), via OpenGameArt | CC0 |
 | `Characters/Maren.glb`, `Hale.glb`, `Pip.glb`, `Wren.glb`, `Ione.glb` (the people: mesh, skeleton and textures, with the clips Idle_Loop, Idle_Talking_Loop, Walk_Loop and Jog_Fwd_Loop taken from the library's own motions and put on each avatar's skeleton) | [Microsoft Rocketbox Avatar Library](https://github.com/microsoft/Microsoft-Rocketbox) (MIT): *Female_Adult_09*, *Security_Male_01*, *Male_Child_01*, *Pilot_Female_01*, *Female_Adult_11*, and the motions `idle_breathe_01`, `gestic_talk_neutral_01`, `walk_neutral`, `run_slow_01`; made by `Tools/process-rocketbox.mjs` | MIT |
+| `Models/Temple/temple.glb` (the temple of the opening: columns, beams, slab, dais and vases of the kit put together by `Tools/make-temple.mjs`) | *Modular Temple* by JWS, [OpenGameArt](https://opengameart.org/content/modular-temple-3d-models) | CC0 |
 | `Audio/music_*.mp3` (the title theme and the tracks of the game) | Composed and recorded by The Telos Project | the project's own |
 
 Music: the title theme and the tracks of the game were composed and recorded by The Telos Project.
