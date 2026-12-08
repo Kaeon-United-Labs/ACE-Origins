@@ -1,0 +1,471 @@
+{
+	"characters": {
+		"sage": {
+			"lines": {
+				"1": {
+					"text": "The door is there whenever you want it. Exzar is only a shape the dark takes, and it can take it again.",
+					"file": "voice_sage_1.mp3",
+					"seconds": 6.92
+				},
+				"2": {
+					"text": "Shall I open the door to Zarus once more?",
+					"file": "voice_sage_2.mp3",
+					"seconds": 2.69
+				},
+				"3": {
+					"text": "Then hold fast to your wings.",
+					"file": "voice_sage_3.mp3",
+					"seconds": 2.59
+				},
+				"4": {
+					"text": "Then the sky is yours. Come back when you like.",
+					"file": "voice_sage_4.mp3",
+					"seconds": 3.24
+				},
+				"5": {
+					"text": "It is done. I felt Exzar's last breath leave the world, like a held note finishing.",
+					"file": "voice_sage_5.mp3",
+					"seconds": 7.08
+				},
+				"6": {
+					"text": "The Wardens are gone from the tree, and the dragons will remember their oaths in their own time. You did this, ACE. Not me, and not the keys.",
+					"file": "voice_sage_6.mp3",
+					"seconds": 9.8
+				},
+				"7": {
+					"text": "I am still here, a while longer, because someone should be. If you ever want to face Exzar again, tell me, and I will open the door.",
+					"file": "voice_sage_7.mp3",
+					"seconds": 10.53
+				},
+				"8": {
+					"text": "The world is yours. There are keys you have not found, and islands out there that I have only dreamed of.",
+					"file": "voice_sage_8.mp3",
+					"seconds": 7.63
+				}
+			},
+			"name": "The Envoy",
+			"voice": "Arabella",
+			"voiceNote": "the Envoy again, at the crown of the tree: the same voice",
+			"model": "elevenlabs/v4-tts"
+		},
+		"envoy": {
+			"lines": {
+				"1": {
+					"text": "Well flown. You have the wings of the old wardens, and no one left who could teach you what they are for.",
+					"file": "voice_envoy_1.mp3",
+					"seconds": 7.31
+				},
+				"2": {
+					"text": "Listen, ACE, for I have not long. The world below is failing. The dragons have forgotten their oaths, and the great tree at the heart of Atlys Prime has begun to take its own roots for chains.",
+					"file": "voice_envoy_2.mp3",
+					"seconds": 13.48
+				},
+				"3": {
+					"text": "At the top of that tree there is a door, and behind it the dark dimension of Zarus, where the dragon Exzar waits. Everything that went wrong began there.",
+					"file": "voice_envoy_3.mp3",
+					"seconds": 10.76
+				},
+				"4": {
+					"text": "I cannot follow you down. I am made of this place, and this place lasts only as long as I hold it together.",
+					"file": "voice_envoy_4.mp3",
+					"seconds": 7.71
+				},
+				"5": {
+					"text": "So I charge you: be the ACE. Find the secret keys the world has hidden. They are words, spoken in three, and each will make you more than you are. You will need every one.",
+					"file": "voice_envoy_5.mp3",
+					"seconds": 13.56
+				},
+				"6": {
+					"text": "Now fall, and when you are ready to rise, you will.",
+					"file": "voice_envoy_6.mp3",
+					"seconds": 4.13
+				},
+				"7": {
+					"text": "Hello, little ACE. You are standing on the first morning, caught and kept. Do not fear the height; the wind here has waited a long time for you.",
+					"file": "voice_envoy_7.mp3",
+					"seconds": 11.15
+				},
+				"8": {
+					"text": "Take off with F, or jump and jump again in the air. Fly to the second island, and set down on it.",
+					"file": "voice_envoy_8.mp3",
+					"seconds": 8.12
+				},
+				"9": {
+					"text": "This is the Sea of Gold. Every cloud below us is a day that nobody lived.",
+					"file": "voice_envoy_9.mp3",
+					"seconds": 6.03
+				},
+				"10": {
+					"text": "The old wardens flew like this, before the dragons forgot their oaths.",
+					"file": "voice_envoy_10.mp3",
+					"seconds": 4.75
+				},
+				"11": {
+					"text": "Good. Land is slower, but it is honest. Walk to the light with the movement keys, and hold Shift to run.",
+					"file": "voice_envoy_11.mp3",
+					"seconds": 8.2
+				},
+				"12": {
+					"text": "On the ground you are only mortal, ACE. The dragons know it too.",
+					"file": "voice_envoy_12.mp3",
+					"seconds": 4.99
+				},
+				"13": {
+					"text": "The third island now. Lanterns hang all round it. The wardens learned their aim on lanterns.",
+					"file": "voice_envoy_13.mp3",
+					"seconds": 7.16
+				},
+				"14": {
+					"text": "Point at one, and fire with the left mouse button. Your bolts go where you look.",
+					"file": "voice_envoy_14.mp3",
+					"seconds": 5.56
+				},
+				"15": {
+					"text": "Out in the world there are things that take forty of them. Aim well, and do not stop.",
+					"file": "voice_envoy_15.mp3",
+					"seconds": 6.11
+				},
+				"16": {
+					"text": "Well shot. Follow me; the temple is not far.",
+					"file": "voice_envoy_16.mp3",
+					"seconds": 3.63
+				},
+				"17": {
+					"text": "Atlys was a garden once, and then a throne, and then a battlefield. I will tell you the rest when we land.",
+					"file": "voice_envoy_17.mp3",
+					"seconds": 7.63
+				},
+				"18": {
+					"text": "Stay close. This place only holds together while I do.",
+					"file": "voice_envoy_18.mp3",
+					"seconds": 4.36
+				},
+				"19": {
+					"text": "Come in. Come to the altar, ACE.",
+					"file": "voice_envoy_19.mp3",
+					"seconds": 2.85
+				},
+				"20": {
+					"text": "Fall, and do not be afraid. Your wings will come back when you need them.",
+					"file": "voice_envoy_20.mp3",
+					"seconds": 5.49
+				}
+			},
+			"name": "The Envoy",
+			"voice": "Arabella",
+			"voiceNote": "a young, mature narrator with a mysterious and emotive tone, for fantasy",
+			"model": "elevenlabs/v4-tts"
+		},
+		"maren": {
+			"lines": {
+				"1": {
+					"text": "You touched the Stone. I can feel it on you, like frost on a window.",
+					"file": "voice_maren_1.mp3",
+					"seconds": 5.25
+				},
+				"2": {
+					"text": "So the old song is waking. Keep the Shard, child. It will remember you.",
+					"file": "voice_maren_2.mp3",
+					"seconds": 5.8
+				},
+				"3": {
+					"text": "Take this warmth with you. It is not much, but it will last.",
+					"file": "voice_maren_3.mp3",
+					"seconds": 4.68
+				},
+				"4": {
+					"text": "Moonapples! Three of them, and not a bruise between them.",
+					"file": "voice_maren_4.mp3",
+					"seconds": 4.05
+				},
+				"5": {
+					"text": "The dragons came over last week and shook my orchard bare. I have not had the heart to walk it since.",
+					"file": "voice_maren_5.mp3",
+					"seconds": 6.77
+				},
+				"6": {
+					"text": "Here, take the light I kept for hard days. And listen, there is something else.",
+					"file": "voice_maren_6.mp3",
+					"seconds": 5.64
+				},
+				"7": {
+					"text": "The old stones to the north have begun to hum. Go to the circle and touch the Moon Stone. Then come back and tell me what it says.",
+					"file": "voice_maren_7.mp3",
+					"seconds": 8.67
+				},
+				"8": {
+					"text": "Three Moonapples, if you would. They fell near the camp, on the grass and under the trees.",
+					"file": "voice_maren_8.mp3",
+					"seconds": 5.96
+				},
+				"9": {
+					"text": "They shine a little at dusk. You will know them when you see them.",
+					"file": "voice_maren_9.mp3",
+					"seconds": 3.79
+				},
+				"10": {
+					"text": "The stone circle is to the north. Touch the Moon Stone and see what answers.",
+					"file": "voice_maren_10.mp3",
+					"seconds": 5.07
+				},
+				"11": {
+					"text": "Mind the sky on the way. The wings are back.",
+					"file": "voice_maren_11.mp3",
+					"seconds": 3
+				},
+				"12": {
+					"text": "Fly well, child. This valley has not had a visitor like you in a long while.",
+					"file": "voice_maren_12.mp3",
+					"seconds": 5.41
+				},
+				"13": {
+					"text": "Oh. A traveller. Sit, sit. The fire is warm, and the soup is not poison, whatever the bats say.",
+					"file": "voice_maren_13.mp3",
+					"seconds": 7.39
+				},
+				"14": {
+					"text": "I am Maren. I keep this camp, such as it is.",
+					"file": "voice_maren_14.mp3",
+					"seconds": 3.87
+				},
+				"15": {
+					"text": "Would you do an old woman a kindness? My Moonapples fell when the dragons flew over. Three of them, scattered round the camp.",
+					"file": "voice_maren_15.mp3",
+					"seconds": 8.05
+				},
+				"16": {
+					"text": "Bring them to me and I will make it worth your while.",
+					"file": "voice_maren_16.mp3",
+					"seconds": 3.24
+				}
+			},
+			"name": "Maren",
+			"voice": "Jane",
+			"voiceNote": "a British audiobook narrator in her fifties: warm, steady, with the cadence of someone who has told stories at a fire",
+			"model": "elevenlabs/v4-tts"
+		},
+		"hale": {
+			"lines": {
+				"1": {
+					"text": "Three bats and a dragon, and you stand here with nothing worse than a scratch.",
+					"file": "voice_hale_1.mp3",
+					"seconds": 4.91
+				},
+				"2": {
+					"text": "The Watch has not seen the sky this quiet in years. Take this. We used it to clear the walls. Bind it to a button and aim at the sky.",
+					"file": "voice_hale_2.mp3",
+					"seconds": 9.64
+				},
+				"3": {
+					"text": "Three bats and one dragon. The bats nest in the hills, and the dragons keep to the high peaks. Keep your height, and keep moving.",
+					"file": "voice_hale_3.mp3",
+					"seconds": 9.17
+				},
+				"4": {
+					"text": "The fort stands because of you. For now.",
+					"file": "voice_hale_4.mp3",
+					"seconds": 3.47
+				},
+				"5": {
+					"text": "Halt. Hale, of the Warden's Watch. You will be the one Maren sent word about.",
+					"file": "voice_hale_5.mp3",
+					"seconds": 5.8
+				},
+				"6": {
+					"text": "The dragons have been testing these walls for a month, and the bats are worse. They never stop.",
+					"file": "voice_hale_6.mp3",
+					"seconds": 6.35
+				},
+				"7": {
+					"text": "I cannot leave my post, but you can fly. Put three bats and one dragon out of the sky, and the Watch will remember it.",
+					"file": "voice_hale_7.mp3",
+					"seconds": 8.59
+				}
+			},
+			"name": "Captain Hale",
+			"voice": "James",
+			"voiceNote": "an adult man, low and slightly husky, modulated and direct: a captain",
+			"model": "elevenlabs/v4-tts"
+		},
+		"ione": {
+			"lines": {
+				"1": {
+					"text": "Hello again, little flier. The sea is still wide, and the sky still empty. Go well.",
+					"file": "voice_ione_1.mp3",
+					"seconds": 7.08
+				},
+				"2": {
+					"text": "Ah. You found the door. Few do. The sea is wide, and the sky above it wider.",
+					"file": "voice_ione_2.mp3",
+					"seconds": 7.24
+				},
+				"3": {
+					"text": "I keep this perch because it keeps me. Sit a moment, and answer me three things. There is no wrong answer, only a true one.",
+					"file": "voice_ione_3.mp3",
+					"seconds": 9.25
+				},
+				"4": {
+					"text": "When the sky is empty and the water wide, what do you trust?",
+					"file": "voice_ione_4.mp3",
+					"seconds": 4.83
+				},
+				"5": {
+					"text": "The wind. It carries everything, and keeps nothing. A generous master.",
+					"file": "voice_ione_5.mp3",
+					"seconds": 6.35
+				},
+				"6": {
+					"text": "The stars. Patient, and always where you left them. A steadying choice.",
+					"file": "voice_ione_6.mp3",
+					"seconds": 6.43
+				},
+				"7": {
+					"text": "Your hands. Then you have never needed to be rescued, only to be told where the shore is.",
+					"file": "voice_ione_7.mp3",
+					"seconds": 6.84
+				},
+				"8": {
+					"text": "A door stands closed before you. What do you do?",
+					"file": "voice_ione_8.mp3",
+					"seconds": 3.79
+				},
+				"9": {
+					"text": "You open it. Good. Doors are only questions that have not been asked.",
+					"file": "voice_ione_9.mp3",
+					"seconds": 5.33
+				},
+				"10": {
+					"text": "You knock. Courtesy is a kind of navigation.",
+					"file": "voice_ione_10.mp3",
+					"seconds": 3.79
+				},
+				"11": {
+					"text": "You study the hinges. Of course you do.",
+					"file": "voice_ione_11.mp3",
+					"seconds": 3.08
+				},
+				"12": {
+					"text": "If you could carry one thing home from here, what would it be?",
+					"file": "voice_ione_12.mp3",
+					"seconds": 3.87
+				},
+				"13": {
+					"text": "A view. It weighs nothing, and you will never lose it.",
+					"file": "voice_ione_13.mp3",
+					"seconds": 4.36
+				},
+				"14": {
+					"text": "Names. Yes. To name a thing is to be unafraid of it.",
+					"file": "voice_ione_14.mp3",
+					"seconds": 4.91
+				},
+				"15": {
+					"text": "Something made. That is the only luggage that grows heavier in a good way.",
+					"file": "voice_ione_15.mp3",
+					"seconds": 5.33
+				},
+				"16": {
+					"text": "Three answers, and every one a window. You are a creature of the wind, and I envy it.",
+					"file": "voice_ione_16.mp3",
+					"seconds": 7.39
+				},
+				"17": {
+					"text": "Take this. It knows which way is home, and it will not mind if you ignore it.",
+					"file": "voice_ione_17.mp3",
+					"seconds": 4.83
+				},
+				"18": {
+					"text": "Three answers, and every one a bearing. You steer by what does not move, and I think you will be found by what does.",
+					"file": "voice_ione_18.mp3",
+					"seconds": 8.83
+				},
+				"19": {
+					"text": "Take this. It is warm, and it knows which way is home.",
+					"file": "voice_ione_19.mp3",
+					"seconds": 3.97
+				},
+				"20": {
+					"text": "Three answers, and every one with something in it you can hold. You are a maker, and the world is short of them.",
+					"file": "voice_ione_20.mp3",
+					"seconds": 8.12
+				}
+			},
+			"name": "Sage Ione",
+			"voice": "Samara",
+			"voiceNote": "an elegant, relaxed, warm and thoughtful British woman: a sage",
+			"model": "elevenlabs/v4-tts"
+		},
+		"pip": {
+			"lines": {
+				"1": {
+					"text": "You touched it! Did you hear it hum? I swear it sang my name.",
+					"file": "voice_pip_1.mp3",
+					"seconds": 3.92
+				},
+				"2": {
+					"text": "Maren will want to know. She always does.",
+					"file": "voice_pip_2.mp3",
+					"seconds": 2.74
+				},
+				"3": {
+					"text": "Oh! A flier! I have never seen anyone leave the ground and come back on purpose.",
+					"file": "voice_pip_3.mp3",
+					"seconds": 4.79
+				},
+				"4": {
+					"text": "I came to listen to the Moon Stone. It hums, you know, if you stand close enough.",
+					"file": "voice_pip_4.mp3",
+					"seconds": 5.29
+				},
+				"5": {
+					"text": "Go on, touch it. Just do not blame me if your hair stands on end.",
+					"file": "voice_pip_5.mp3",
+					"seconds": 3.67
+				}
+			},
+			"name": "Pip",
+			"voice": "Determined_Man +10 semitones",
+			"voiceNote": "a boy of about nine: a man's voice of MiniMax raised ten semitones (no preset voice is a child)",
+			"model": "fal-ai/minimax/speech-2.8-hd"
+		},
+		"wren": {
+			"lines": {
+				"1": {
+					"text": "The wind is kind today. Go well, flier.",
+					"file": "voice_wren_1.mp3",
+					"seconds": 3.24
+				},
+				"2": {
+					"text": "If you meet the Sage, tell her that Wren says the sea is still wide.",
+					"file": "voice_wren_2.mp3",
+					"seconds": 4.75
+				},
+				"3": {
+					"text": "Hoo! Hold still, hold still. Another one who flies! I have been round this coast for three days and you are the first who did not run from me.",
+					"file": "voice_wren_3.mp3",
+					"seconds": 10.53
+				},
+				"4": {
+					"text": "I am Wren. I carry words between the islands, when there is anyone left to carry them for: Atlys here, the Quay across the water to the east, and the Sage's perch above the clouds.",
+					"file": "voice_wren_4.mp3",
+					"seconds": 12.43
+				},
+				"5": {
+					"text": "If you ever want company in the sky, fly toward the light and I will find you. And take this. It is only a feather, but it is a good one.",
+					"file": "voice_wren_5.mp3",
+					"seconds": 9.64
+				}
+			},
+			"name": "Wren",
+			"voice": "Alexandra",
+			"voiceNote": "youthful and authentic, conversational and down-to-earth: someone who flies for the joy of it",
+			"model": "elevenlabs/v4-tts"
+		}
+	},
+	"about": "A list of what each person says and the file that says it, for a person to read. The game does not read this file: the numbers are put into the conversations by Tools/build.mjs, and a line whose file is not here is said by the browser's voice. Made by Tools/make-voices.mjs.",
+	"service": {
+		"provider": "Genspark",
+		"model": "elevenlabs/v4-tts",
+		"tier": "standard"
+	}
+}
