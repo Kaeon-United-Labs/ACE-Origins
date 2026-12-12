@@ -23,7 +23,7 @@
 			"utilities": {
 				"ground": {
 					"source": [
-						"Assets/Terrain/ember_height.png"
+						"Assets/Terrain/earth_height.png"
 					],
 					"properties": {
 						"tags": [
@@ -36,7 +36,7 @@
 								6144
 							],
 							"elevation": [
-								-80,
+								-320,
 								1500
 							],
 							"encoding": "rg16",
@@ -76,8 +76,8 @@
 								8000
 							],
 							"layers": {
-								"splat": "Assets/Terrain/ember_splat.png",
-								"forest": "Assets/Terrain/ember_forest.png"
+								"splat": "Assets/Terrain/earth_splat.png",
+								"forest": "Assets/Terrain/earth_forest.png"
 							}
 						}
 					}
@@ -114,7 +114,7 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/ember_pine.bin",
+									"table": "Assets/Scatter/earth_pine.bin",
 									"chunk": 256,
 									"lods": [
 										{
@@ -174,7 +174,7 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/ember_boulder_b.bin",
+									"table": "Assets/Scatter/earth_boulder_b.bin",
 									"chunk": 256,
 									"lods": [
 										{
@@ -224,7 +224,7 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/ember_boulder_c.bin",
+									"table": "Assets/Scatter/earth_boulder_c.bin",
 									"chunk": 256,
 									"lods": [
 										{
@@ -251,48 +251,6 @@
 						}
 					}
 				},
-				"bush": {
-					"properties": {
-						"meta": {
-							"data": {
-								"position": [
-									0,
-									0,
-									0
-								]
-							}
-						}
-					},
-					"utilities": {
-						"scatter": {
-							"properties": {
-								"tags": [
-									"scatter",
-									"telos-ace"
-								],
-								"data": {
-									"table": "Assets/Scatter/ember_bush.bin",
-									"chunk": 128,
-									"lods": [
-										{
-											"source": [
-												"Assets/Models/Flora/bush_lod0.glb"
-											],
-											"range": 90
-										},
-										{
-											"source": [
-												"Assets/Models/Flora/bush_lod1.glb"
-											],
-											"range": 360
-										}
-									],
-									"align": 0.8
-								}
-							}
-						}
-					}
-				},
 				"shrub": {
 					"properties": {
 						"meta": {
@@ -313,7 +271,7 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/ember_shrub.bin",
+									"table": "Assets/Scatter/earth_shrub.bin",
 									"chunk": 96,
 									"lods": [
 										{
@@ -321,6 +279,48 @@
 												"Assets/Models/Flora/shrub2.glb"
 											],
 											"range": 130
+										}
+									],
+									"align": 0.8
+								}
+							}
+						}
+					}
+				},
+				"bush": {
+					"properties": {
+						"meta": {
+							"data": {
+								"position": [
+									0,
+									0,
+									0
+								]
+							}
+						}
+					},
+					"utilities": {
+						"scatter": {
+							"properties": {
+								"tags": [
+									"scatter",
+									"telos-ace"
+								],
+								"data": {
+									"table": "Assets/Scatter/earth_bush.bin",
+									"chunk": 128,
+									"lods": [
+										{
+											"source": [
+												"Assets/Models/Flora/bush_lod0.glb"
+											],
+											"range": 90
+										},
+										{
+											"source": [
+												"Assets/Models/Flora/bush_lod1.glb"
+											],
+											"range": 360
 										}
 									],
 									"align": 0.8
@@ -349,7 +349,7 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/ember_grass.bin",
+									"table": "Assets/Scatter/earth_grass.bin",
 									"chunk": 64,
 									"sway": {
 										"amount": 0.12,
@@ -759,6 +759,365 @@
 										"receive": true
 									},
 									"order": 9
+								}
+							}
+						}
+					}
+				}
+			}
+		},
+		"fog": {
+			"properties": {
+				"meta": {
+					"data": {}
+				}
+			},
+			"packages": {
+				"layer0": {
+					"properties": {
+						"meta": {
+							"data": {
+								"position": [
+									-14500,
+									-220.4,
+									-14500
+								]
+							}
+						}
+					},
+					"utilities": {
+						"mist": {
+							"source": [
+								"Assets/Textures/smoke.png"
+							],
+							"properties": {
+								"tags": [
+									"particles",
+									"telos-ace"
+								],
+								"data": {
+									"capacity": 420,
+									"emitting": true,
+									"rate": 15,
+									"size": [
+										300,
+										420
+									],
+									"life": [
+										26,
+										36
+									],
+									"speed": [
+										0.4,
+										2.2
+									],
+									"radius": 380,
+									"spread": 0.4,
+									"gravity": [
+										0,
+										0.4,
+										0
+									],
+									"color": [
+										0.84,
+										0.89,
+										0.86,
+										0.7
+									],
+									"color2": [
+										0.7,
+										0.78,
+										0.74,
+										0.65
+									],
+									"fade": [
+										0.7,
+										0.77,
+										0.73,
+										0
+									],
+									"blend": "standard",
+									"timeScale": 0.016
+								}
+							}
+						}
+					}
+				},
+				"layer1": {
+					"properties": {
+						"meta": {
+							"data": {
+								"position": [
+									-14500,
+									-85.76,
+									-14500
+								]
+							}
+						}
+					},
+					"utilities": {
+						"mist": {
+							"source": [
+								"Assets/Textures/smoke.png"
+							],
+							"properties": {
+								"tags": [
+									"particles",
+									"telos-ace"
+								],
+								"data": {
+									"capacity": 420,
+									"emitting": true,
+									"rate": 15,
+									"size": [
+										300,
+										420
+									],
+									"life": [
+										26,
+										36
+									],
+									"speed": [
+										0.4,
+										2.2
+									],
+									"radius": 380,
+									"spread": 0.4,
+									"gravity": [
+										0,
+										0.4,
+										0
+									],
+									"color": [
+										0.84,
+										0.89,
+										0.86,
+										0.7
+									],
+									"color2": [
+										0.7,
+										0.78,
+										0.74,
+										0.65
+									],
+									"fade": [
+										0.7,
+										0.77,
+										0.73,
+										0
+									],
+									"blend": "standard",
+									"timeScale": 0.016
+								}
+							}
+						}
+					}
+				},
+				"layer2": {
+					"properties": {
+						"meta": {
+							"data": {
+								"position": [
+									-14500,
+									72.64,
+									-14500
+								]
+							}
+						}
+					},
+					"utilities": {
+						"mist": {
+							"source": [
+								"Assets/Textures/smoke.png"
+							],
+							"properties": {
+								"tags": [
+									"particles",
+									"telos-ace"
+								],
+								"data": {
+									"capacity": 420,
+									"emitting": true,
+									"rate": 15,
+									"size": [
+										300,
+										420
+									],
+									"life": [
+										26,
+										36
+									],
+									"speed": [
+										0.4,
+										2.2
+									],
+									"radius": 380,
+									"spread": 0.4,
+									"gravity": [
+										0,
+										0.4,
+										0
+									],
+									"color": [
+										0.84,
+										0.89,
+										0.86,
+										0.7
+									],
+									"color2": [
+										0.7,
+										0.78,
+										0.74,
+										0.65
+									],
+									"fade": [
+										0.7,
+										0.77,
+										0.73,
+										0
+									],
+									"blend": "standard",
+									"timeScale": 0.016
+								}
+							}
+						}
+					}
+				},
+				"layer3": {
+					"properties": {
+						"meta": {
+							"data": {
+								"position": [
+									-14500,
+									246.88,
+									-14500
+								]
+							}
+						}
+					},
+					"utilities": {
+						"mist": {
+							"source": [
+								"Assets/Textures/smoke.png"
+							],
+							"properties": {
+								"tags": [
+									"particles",
+									"telos-ace"
+								],
+								"data": {
+									"capacity": 420,
+									"emitting": true,
+									"rate": 15,
+									"size": [
+										300,
+										420
+									],
+									"life": [
+										26,
+										36
+									],
+									"speed": [
+										0.4,
+										2.2
+									],
+									"radius": 380,
+									"spread": 0.4,
+									"gravity": [
+										0,
+										0.4,
+										0
+									],
+									"color": [
+										0.84,
+										0.89,
+										0.86,
+										0.7
+									],
+									"color2": [
+										0.7,
+										0.78,
+										0.74,
+										0.65
+									],
+									"fade": [
+										0.7,
+										0.77,
+										0.73,
+										0
+									],
+									"blend": "standard",
+									"timeScale": 0.016
+								}
+							}
+						}
+					}
+				},
+				"layer4": {
+					"properties": {
+						"meta": {
+							"data": {
+								"position": [
+									-14500,
+									452.8,
+									-14500
+								]
+							}
+						}
+					},
+					"utilities": {
+						"mist": {
+							"source": [
+								"Assets/Textures/smoke.png"
+							],
+							"properties": {
+								"tags": [
+									"particles",
+									"telos-ace"
+								],
+								"data": {
+									"capacity": 420,
+									"emitting": true,
+									"rate": 15,
+									"size": [
+										240,
+										400
+									],
+									"life": [
+										26,
+										36
+									],
+									"speed": [
+										0.4,
+										2.2
+									],
+									"radius": 380,
+									"spread": 0.4,
+									"gravity": [
+										0,
+										0.4,
+										0
+									],
+									"color": [
+										0.84,
+										0.89,
+										0.86,
+										0.7
+									],
+									"color2": [
+										0.7,
+										0.78,
+										0.74,
+										0.65
+									],
+									"fade": [
+										0.7,
+										0.77,
+										0.73,
+										0
+									],
+									"blend": "standard",
+									"timeScale": 0.016
 								}
 							}
 						}

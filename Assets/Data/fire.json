@@ -23,7 +23,7 @@
 			"utilities": {
 				"ground": {
 					"source": [
-						"Assets/Terrain/stone_height.png"
+						"Assets/Terrain/fire_height.png"
 					],
 					"properties": {
 						"tags": [
@@ -36,7 +36,7 @@
 								6144
 							],
 							"elevation": [
-								-80,
+								-320,
 								1500
 							],
 							"encoding": "rg16",
@@ -76,8 +76,8 @@
 								8000
 							],
 							"layers": {
-								"splat": "Assets/Terrain/stone_splat.png",
-								"forest": "Assets/Terrain/stone_forest.png"
+								"splat": "Assets/Terrain/fire_splat.png",
+								"forest": "Assets/Terrain/fire_forest.png"
 							}
 						}
 					}
@@ -114,7 +114,7 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/stone_pine.bin",
+									"table": "Assets/Scatter/fire_pine.bin",
 									"chunk": 256,
 									"lods": [
 										{
@@ -174,7 +174,7 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/stone_fir.bin",
+									"table": "Assets/Scatter/fire_fir.bin",
 									"chunk": 256,
 									"lods": [
 										{
@@ -234,7 +234,7 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/stone_boulder_c.bin",
+									"table": "Assets/Scatter/fire_boulder_c.bin",
 									"chunk": 256,
 									"lods": [
 										{
@@ -284,7 +284,7 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/stone_boulder_b.bin",
+									"table": "Assets/Scatter/fire_boulder_b.bin",
 									"chunk": 256,
 									"lods": [
 										{
@@ -334,7 +334,7 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/stone_mossrock.bin",
+									"table": "Assets/Scatter/fire_mossrock.bin",
 									"chunk": 128,
 									"lods": [
 										{
@@ -388,7 +388,7 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/stone_shrub.bin",
+									"table": "Assets/Scatter/fire_shrub.bin",
 									"chunk": 96,
 									"lods": [
 										{
@@ -424,7 +424,7 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/stone_fern.bin",
+									"table": "Assets/Scatter/fire_fern.bin",
 									"chunk": 64,
 									"lods": [
 										{
@@ -460,7 +460,7 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/stone_bush.bin",
+									"table": "Assets/Scatter/fire_bush.bin",
 									"chunk": 128,
 									"lods": [
 										{
@@ -502,7 +502,7 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/stone_flower_c.bin",
+									"table": "Assets/Scatter/fire_flower_c.bin",
 									"chunk": 64,
 									"lods": [
 										{
@@ -538,7 +538,7 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/stone_flower_a.bin",
+									"table": "Assets/Scatter/fire_flower_a.bin",
 									"chunk": 64,
 									"lods": [
 										{
@@ -574,7 +574,7 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/stone_grass.bin",
+									"table": "Assets/Scatter/fire_grass.bin",
 									"chunk": 64,
 									"sway": {
 										"amount": 0.12,

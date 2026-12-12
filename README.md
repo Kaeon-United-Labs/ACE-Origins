@@ -25,7 +25,7 @@ Saves are kept by the browser, so they stay on the machine and the address you p
 | Pan across the view | A / D. E or Space to rise, Q or Ctrl to descend | left stick sideways, right stick up and down |
 | Boost / run | Shift (flying: drains the blue bar) | left grip |
 | **Left / right mouse button** | whatever the inventory has put on each (see below), or J / K | right trigger / right grip |
-| Fly / fall | F toggles. Taking off from the ground gives a push; letting go in the air drops you from the speed you had. C drops you too; Q or Ctrl down to the ground lands you; Space in the air takes off again | left trigger |
+| Fly / fall | F toggles. Taking off from the ground gives a push; letting go in the air drops you from the speed you had. Q or Ctrl down to the ground lands you; Space in the air takes off again | left trigger |
 | Walk and jump | WASD, Shift to run, Space to jump. You steer a little in the air | left stick |
 | **Swim** | Fly into the sea and carry on: flying is the same in water as in air. On foot, walk in until the water is deeper than you and you swim: where you look, at walking pace. You float up to tread water with your head in the air to look around, but you cannot leave the water. E / Space rise, Q / Ctrl sink | |
 | **Interact** | **R**: talk to someone, or take something | |

@@ -1,0 +1,678 @@
+{
+  "properties": {
+    "meta": {
+      "data": {}
+    }
+  },
+  "packages": {
+    "terrain": {
+      "properties": {
+        "meta": {
+          "data": {
+            "position": [
+              -32000,
+              0,
+              -32000
+            ]
+          },
+          "tags": [
+            "ground"
+          ]
+        }
+      },
+      "utilities": {
+        "ground": {
+          "source": [
+            "Assets/Terrain/crater_height.png"
+          ],
+          "properties": {
+            "tags": [
+              "terrain",
+              "telos-ace"
+            ],
+            "data": {
+              "size": [
+                3072,
+                3072
+              ],
+              "elevation": [
+                -200,
+                3400
+              ],
+              "encoding": "rg16",
+              "chunk": 128,
+              "tile": 5,
+              "rockTile": 8,
+              "grassTint": [
+                0.6,
+                0.82,
+                0.5
+              ],
+              "blend": 420,
+              "lods": [
+                {
+                  "range": 700,
+                  "step": 1
+                },
+                {
+                  "range": 1600,
+                  "step": 2
+                },
+                {
+                  "range": 3600,
+                  "step": 4
+                },
+                {
+                  "range": 1000000000,
+                  "step": 8
+                }
+              ],
+              "layers": {
+                "splat": "Assets/Terrain/crater_splat.png",
+                "forest": "Assets/Terrain/crater_forest.png"
+              }
+            }
+          }
+        }
+      }
+    },
+    "plants": {
+      "properties": {
+        "meta": {
+          "data": {}
+        }
+      },
+      "packages": {
+        "broad_c": {
+          "properties": {
+            "meta": {
+              "data": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "tags": [
+                "solid"
+              ]
+            }
+          },
+          "utilities": {
+            "scatter": {
+              "properties": {
+                "tags": [
+                  "scatter",
+                  "telos-ace"
+                ],
+                "data": {
+                  "table": "Assets/Scatter/crater_broad_c.bin",
+                  "chunk": 256,
+                  "lods": [
+                    {
+                      "source": [
+                        "Assets/Models/Flora/island3_lod0.glb"
+                      ],
+                      "range": 90
+                    },
+                    {
+                      "source": [
+                        "Assets/Models/Flora/island3_lod1.glb"
+                      ],
+                      "range": 300
+                    },
+                    {
+                      "source": [
+                        "Assets/Models/Flora/island3_lod2.glb"
+                      ],
+                      "range": 800
+                    },
+                    {
+                      "source": [
+                        "Assets/Models/Flora/island3_lod3.glb"
+                      ],
+                      "range": 2200,
+                      "merge": 4
+                    }
+                  ],
+                  "collide": {
+                    "radius": 0.4,
+                    "height": 7,
+                    "crown": {
+                      "radius": 2.8,
+                      "base": 2,
+                      "height": 4.5
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "broad_d": {
+          "properties": {
+            "meta": {
+              "data": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "tags": [
+                "solid"
+              ]
+            }
+          },
+          "utilities": {
+            "scatter": {
+              "properties": {
+                "tags": [
+                  "scatter",
+                  "telos-ace"
+                ],
+                "data": {
+                  "table": "Assets/Scatter/crater_broad_d.bin",
+                  "chunk": 256,
+                  "lods": [
+                    {
+                      "source": [
+                        "Assets/Models/Flora/smalltree_lod0.glb"
+                      ],
+                      "range": 90
+                    },
+                    {
+                      "source": [
+                        "Assets/Models/Flora/smalltree_lod1.glb"
+                      ],
+                      "range": 300
+                    },
+                    {
+                      "source": [
+                        "Assets/Models/Flora/smalltree_lod2.glb"
+                      ],
+                      "range": 800
+                    },
+                    {
+                      "source": [
+                        "Assets/Models/Flora/smalltree_lod3.glb"
+                      ],
+                      "range": 2200,
+                      "merge": 4
+                    }
+                  ],
+                  "collide": {
+                    "radius": 0.35,
+                    "height": 8,
+                    "crown": {
+                      "radius": 2.2,
+                      "base": 2.5,
+                      "height": 5.5
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "broad_j": {
+          "properties": {
+            "meta": {
+              "data": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "tags": [
+                "solid"
+              ]
+            }
+          },
+          "utilities": {
+            "scatter": {
+              "properties": {
+                "tags": [
+                  "scatter",
+                  "telos-ace"
+                ],
+                "data": {
+                  "table": "Assets/Scatter/crater_broad_j.bin",
+                  "chunk": 256,
+                  "lods": [
+                    {
+                      "source": [
+                        "Assets/Models/Flora/jacaranda_lod0.glb"
+                      ],
+                      "range": 120
+                    },
+                    {
+                      "source": [
+                        "Assets/Models/Flora/jacaranda_lod1.glb"
+                      ],
+                      "range": 360
+                    },
+                    {
+                      "source": [
+                        "Assets/Models/Flora/jacaranda_lod2.glb"
+                      ],
+                      "range": 900
+                    },
+                    {
+                      "source": [
+                        "Assets/Models/Flora/jacaranda_lod3.glb"
+                      ],
+                      "range": 2400,
+                      "merge": 4
+                    }
+                  ],
+                  "collide": {
+                    "radius": 0.6,
+                    "height": 13,
+                    "crown": {
+                      "radius": 4.5,
+                      "base": 4.5,
+                      "height": 8.5
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "fern": {
+          "properties": {
+            "meta": {
+              "data": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "utilities": {
+            "scatter": {
+              "properties": {
+                "tags": [
+                  "scatter",
+                  "telos-ace"
+                ],
+                "data": {
+                  "table": "Assets/Scatter/crater_fern.bin",
+                  "chunk": 64,
+                  "lods": [
+                    {
+                      "source": [
+                        "Assets/Models/Flora/fern.glb"
+                      ],
+                      "range": 90
+                    }
+                  ],
+                  "align": 0.9
+                }
+              }
+            }
+          }
+        },
+        "bush": {
+          "properties": {
+            "meta": {
+              "data": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "utilities": {
+            "scatter": {
+              "properties": {
+                "tags": [
+                  "scatter",
+                  "telos-ace"
+                ],
+                "data": {
+                  "table": "Assets/Scatter/crater_bush.bin",
+                  "chunk": 128,
+                  "lods": [
+                    {
+                      "source": [
+                        "Assets/Models/Flora/bush_lod0.glb"
+                      ],
+                      "range": 90
+                    },
+                    {
+                      "source": [
+                        "Assets/Models/Flora/bush_lod1.glb"
+                      ],
+                      "range": 360
+                    }
+                  ],
+                  "align": 0.8
+                }
+              }
+            }
+          }
+        },
+        "shrub": {
+          "properties": {
+            "meta": {
+              "data": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "utilities": {
+            "scatter": {
+              "properties": {
+                "tags": [
+                  "scatter",
+                  "telos-ace"
+                ],
+                "data": {
+                  "table": "Assets/Scatter/crater_shrub.bin",
+                  "chunk": 96,
+                  "lods": [
+                    {
+                      "source": [
+                        "Assets/Models/Flora/shrub2.glb"
+                      ],
+                      "range": 130
+                    }
+                  ],
+                  "align": 0.8
+                }
+              }
+            }
+          }
+        },
+        "flower_a": {
+          "properties": {
+            "meta": {
+              "data": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "utilities": {
+            "scatter": {
+              "properties": {
+                "tags": [
+                  "scatter",
+                  "telos-ace"
+                ],
+                "data": {
+                  "table": "Assets/Scatter/crater_flower_a.bin",
+                  "chunk": 64,
+                  "lods": [
+                    {
+                      "source": [
+                        "Assets/Models/Flora/flower_a.glb"
+                      ],
+                      "range": 90
+                    }
+                  ],
+                  "align": 0.9
+                }
+              }
+            }
+          }
+        },
+        "flower_c": {
+          "properties": {
+            "meta": {
+              "data": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "utilities": {
+            "scatter": {
+              "properties": {
+                "tags": [
+                  "scatter",
+                  "telos-ace"
+                ],
+                "data": {
+                  "table": "Assets/Scatter/crater_flower_c.bin",
+                  "chunk": 64,
+                  "lods": [
+                    {
+                      "source": [
+                        "Assets/Models/Flora/flower_c.glb"
+                      ],
+                      "range": 90
+                    }
+                  ],
+                  "align": 0.9
+                }
+              }
+            }
+          }
+        },
+        "mossrock": {
+          "properties": {
+            "meta": {
+              "data": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "tags": [
+                "solid"
+              ]
+            }
+          },
+          "utilities": {
+            "scatter": {
+              "properties": {
+                "tags": [
+                  "scatter",
+                  "telos-ace"
+                ],
+                "data": {
+                  "table": "Assets/Scatter/crater_mossrock.bin",
+                  "chunk": 128,
+                  "lods": [
+                    {
+                      "source": [
+                        "Assets/Models/Flora/mossrock_a_lod0m.glb"
+                      ],
+                      "range": 110
+                    },
+                    {
+                      "source": [
+                        "Assets/Models/Flora/mossrock_a_lod1.glb"
+                      ],
+                      "range": 260
+                    },
+                    {
+                      "source": [
+                        "Assets/Models/Flora/mossrock_a_lod2.glb"
+                      ],
+                      "range": 800,
+                      "merge": 4
+                    }
+                  ],
+                  "collide": {
+                    "radius": 3.4,
+                    "base": -0.5,
+                    "height": 1.6
+                  },
+                  "align": 1
+                }
+              }
+            }
+          }
+        },
+        "boulder_b": {
+          "properties": {
+            "meta": {
+              "data": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "tags": [
+                "solid"
+              ]
+            }
+          },
+          "utilities": {
+            "scatter": {
+              "properties": {
+                "tags": [
+                  "scatter",
+                  "telos-ace"
+                ],
+                "data": {
+                  "table": "Assets/Scatter/crater_boulder_b.bin",
+                  "chunk": 256,
+                  "lods": [
+                    {
+                      "source": [
+                        "Assets/Models/boulder_b_lod0.glb"
+                      ],
+                      "range": 500
+                    },
+                    {
+                      "source": [
+                        "Assets/Models/boulder_b_lod1.glb"
+                      ],
+                      "range": 2600,
+                      "merge": 4
+                    }
+                  ],
+                  "collide": {
+                    "radius": 1.25,
+                    "height": 0.95
+                  },
+                  "align": 1
+                }
+              }
+            }
+          }
+        },
+        "boulder_c": {
+          "properties": {
+            "meta": {
+              "data": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "tags": [
+                "solid"
+              ]
+            }
+          },
+          "utilities": {
+            "scatter": {
+              "properties": {
+                "tags": [
+                  "scatter",
+                  "telos-ace"
+                ],
+                "data": {
+                  "table": "Assets/Scatter/crater_boulder_c.bin",
+                  "chunk": 256,
+                  "lods": [
+                    {
+                      "source": [
+                        "Assets/Models/boulder_c_lod0.glb"
+                      ],
+                      "range": 500
+                    },
+                    {
+                      "source": [
+                        "Assets/Models/boulder_c_lod1.glb"
+                      ],
+                      "range": 2600,
+                      "merge": 4
+                    }
+                  ],
+                  "collide": {
+                    "radius": 1.5,
+                    "height": 1.4
+                  },
+                  "align": 1
+                }
+              }
+            }
+          }
+        },
+        "grass": {
+          "properties": {
+            "meta": {
+              "data": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "utilities": {
+            "scatter": {
+              "properties": {
+                "tags": [
+                  "scatter",
+                  "telos-ace"
+                ],
+                "data": {
+                  "table": "Assets/Scatter/crater_grass.bin",
+                  "chunk": 64,
+                  "sway": {
+                    "amount": 0.12,
+                    "speed": 1.5,
+                    "scale": 0.28
+                  },
+                  "lit": "up",
+                  "align": 1,
+                  "lods": [
+                    {
+                      "source": [
+                        "Assets/Models/Flora/grass_lod0.glb"
+                      ],
+                      "range": 24
+                    },
+                    {
+                      "source": [
+                        "Assets/Models/Flora/grass_lod1.glb"
+                      ],
+                      "range": 72
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
