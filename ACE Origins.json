@@ -2004,7 +2004,7 @@
 						}
 					}
 				},
-				"mossrock": {
+				"mossrock0": {
 					"properties": {
 						"meta": {
 							"data": {
@@ -2027,33 +2027,318 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/mossrock.bin",
+									"table": "Assets/Scatter/mossrock0.bin",
 									"chunk": 128,
 									"lods": [
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a_lod0m.glb"
+												"Assets/Models/Flora/mossrock_a0_lod0m.glb"
 											],
 											"range": 110
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a_lod1.glb"
+												"Assets/Models/Flora/mossrock_a0_lod1.glb"
 											],
 											"range": 260
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a_lod2.glb"
+												"Assets/Models/Flora/mossrock_a0_lod2.glb"
 											],
 											"range": 800,
 											"merge": 4
 										}
 									],
 									"collide": {
-										"radius": 3.4,
-										"base": -0.5,
-										"height": 1.6
+										"radius": 1.38,
+										"base": -0.57,
+										"height": 1.2
+									},
+									"align": 1
+								}
+							}
+						}
+					}
+				},
+				"mossrock1": {
+					"properties": {
+						"meta": {
+							"data": {
+								"position": [
+									0,
+									0,
+									0
+								]
+							},
+							"tags": [
+								"solid"
+							]
+						}
+					},
+					"utilities": {
+						"scatter": {
+							"properties": {
+								"tags": [
+									"scatter",
+									"telos-ace"
+								],
+								"data": {
+									"table": "Assets/Scatter/mossrock1.bin",
+									"chunk": 128,
+									"lods": [
+										{
+											"source": [
+												"Assets/Models/Flora/mossrock_a1_lod0m.glb"
+											],
+											"range": 110
+										},
+										{
+											"source": [
+												"Assets/Models/Flora/mossrock_a1_lod1.glb"
+											],
+											"range": 260
+										},
+										{
+											"source": [
+												"Assets/Models/Flora/mossrock_a1_lod2.glb"
+											],
+											"range": 800,
+											"merge": 4
+										}
+									],
+									"collide": {
+										"radius": 1.65,
+										"base": -0.64,
+										"height": 1.46
+									},
+									"align": 1
+								}
+							}
+						}
+					}
+				},
+				"mossrock2": {
+					"properties": {
+						"meta": {
+							"data": {
+								"position": [
+									0,
+									0,
+									0
+								]
+							},
+							"tags": [
+								"solid"
+							]
+						}
+					},
+					"utilities": {
+						"scatter": {
+							"properties": {
+								"tags": [
+									"scatter",
+									"telos-ace"
+								],
+								"data": {
+									"table": "Assets/Scatter/mossrock2.bin",
+									"chunk": 128,
+									"lods": [
+										{
+											"source": [
+												"Assets/Models/Flora/mossrock_a2_lod0m.glb"
+											],
+											"range": 110
+										},
+										{
+											"source": [
+												"Assets/Models/Flora/mossrock_a2_lod1.glb"
+											],
+											"range": 260
+										},
+										{
+											"source": [
+												"Assets/Models/Flora/mossrock_a2_lod2.glb"
+											],
+											"range": 800,
+											"merge": 4
+										}
+									],
+									"collide": {
+										"radius": 1.54,
+										"base": -0.47,
+										"height": 1.26
+									},
+									"align": 1
+								}
+							}
+						}
+					}
+				},
+				"mossrock3": {
+					"properties": {
+						"meta": {
+							"data": {
+								"position": [
+									0,
+									0,
+									0
+								]
+							},
+							"tags": [
+								"solid"
+							]
+						}
+					},
+					"utilities": {
+						"scatter": {
+							"properties": {
+								"tags": [
+									"scatter",
+									"telos-ace"
+								],
+								"data": {
+									"table": "Assets/Scatter/mossrock3.bin",
+									"chunk": 128,
+									"lods": [
+										{
+											"source": [
+												"Assets/Models/Flora/mossrock_a3_lod0m.glb"
+											],
+											"range": 110
+										},
+										{
+											"source": [
+												"Assets/Models/Flora/mossrock_a3_lod1.glb"
+											],
+											"range": 260
+										},
+										{
+											"source": [
+												"Assets/Models/Flora/mossrock_a3_lod2.glb"
+											],
+											"range": 800,
+											"merge": 4
+										}
+									],
+									"collide": {
+										"radius": 1.11,
+										"base": -0.66,
+										"height": 1.76
+									},
+									"align": 1
+								}
+							}
+						}
+					}
+				},
+				"mossrock4": {
+					"properties": {
+						"meta": {
+							"data": {
+								"position": [
+									0,
+									0,
+									0
+								]
+							},
+							"tags": [
+								"solid"
+							]
+						}
+					},
+					"utilities": {
+						"scatter": {
+							"properties": {
+								"tags": [
+									"scatter",
+									"telos-ace"
+								],
+								"data": {
+									"table": "Assets/Scatter/mossrock4.bin",
+									"chunk": 128,
+									"lods": [
+										{
+											"source": [
+												"Assets/Models/Flora/mossrock_a4_lod0m.glb"
+											],
+											"range": 110
+										},
+										{
+											"source": [
+												"Assets/Models/Flora/mossrock_a4_lod1.glb"
+											],
+											"range": 260
+										},
+										{
+											"source": [
+												"Assets/Models/Flora/mossrock_a4_lod2.glb"
+											],
+											"range": 800,
+											"merge": 4
+										}
+									],
+									"collide": {
+										"radius": 1.37,
+										"base": -0.52,
+										"height": 1.25
+									},
+									"align": 1
+								}
+							}
+						}
+					}
+				},
+				"mossrock5": {
+					"properties": {
+						"meta": {
+							"data": {
+								"position": [
+									0,
+									0,
+									0
+								]
+							},
+							"tags": [
+								"solid"
+							]
+						}
+					},
+					"utilities": {
+						"scatter": {
+							"properties": {
+								"tags": [
+									"scatter",
+									"telos-ace"
+								],
+								"data": {
+									"table": "Assets/Scatter/mossrock5.bin",
+									"chunk": 128,
+									"lods": [
+										{
+											"source": [
+												"Assets/Models/Flora/mossrock_a5_lod0m.glb"
+											],
+											"range": 110
+										},
+										{
+											"source": [
+												"Assets/Models/Flora/mossrock_a5_lod1.glb"
+											],
+											"range": 260
+										},
+										{
+											"source": [
+												"Assets/Models/Flora/mossrock_a5_lod2.glb"
+											],
+											"range": 800,
+											"merge": 4
+										}
+									],
+									"collide": {
+										"radius": 1.22,
+										"base": -0.41,
+										"height": 1.09
 									},
 									"align": 1
 								}
@@ -2186,72 +2471,6 @@
 											"radius": 3,
 											"base": 4,
 											"height": 8
-										}
-									}
-								}
-							}
-						}
-					}
-				},
-				"broad_c": {
-					"properties": {
-						"meta": {
-							"data": {
-								"position": [
-									0,
-									0,
-									0
-								]
-							},
-							"tags": [
-								"solid"
-							]
-						}
-					},
-					"utilities": {
-						"scatter": {
-							"properties": {
-								"tags": [
-									"scatter",
-									"telos-ace"
-								],
-								"data": {
-									"table": "Assets/Scatter/broad_c.bin",
-									"chunk": 256,
-									"lods": [
-										{
-											"source": [
-												"Assets/Models/Flora/island3_lod0.glb"
-											],
-											"range": 90
-										},
-										{
-											"source": [
-												"Assets/Models/Flora/island3_lod1.glb"
-											],
-											"range": 300
-										},
-										{
-											"source": [
-												"Assets/Models/Flora/island3_lod2.glb"
-											],
-											"range": 800
-										},
-										{
-											"source": [
-												"Assets/Models/Flora/island3_lod3.glb"
-											],
-											"range": 2200,
-											"merge": 4
-										}
-									],
-									"collide": {
-										"radius": 0.4,
-										"height": 7,
-										"crown": {
-											"radius": 2.8,
-											"base": 2,
-											"height": 4.5
 										}
 									}
 								}
@@ -22998,6 +23217,84 @@
 						"clip": {
 							"source": [
 								"Assets/Audio/music_zarus.mp3"
+							],
+							"properties": {
+								"tags": [
+									"audio",
+									"telos-ace"
+								],
+								"data": {
+									"spatial": false,
+									"loop": true,
+									"autoplay": false,
+									"volume": 0
+								}
+							}
+						}
+					}
+				},
+				"whirlpool": {
+					"properties": {
+						"meta": {
+							"data": {}
+						}
+					},
+					"utilities": {
+						"clip": {
+							"source": [
+								"Assets/Audio/whirlpool.wav"
+							],
+							"properties": {
+								"tags": [
+									"audio",
+									"telos-ace"
+								],
+								"data": {
+									"spatial": false,
+									"loop": true,
+									"autoplay": false,
+									"volume": 0
+								}
+							}
+						}
+					}
+				},
+				"musicLabyrinth": {
+					"properties": {
+						"meta": {
+							"data": {}
+						}
+					},
+					"utilities": {
+						"clip": {
+							"source": [
+								"Assets/Audio/music_labyrinth.mp3"
+							],
+							"properties": {
+								"tags": [
+									"audio",
+									"telos-ace"
+								],
+								"data": {
+									"spatial": false,
+									"loop": true,
+									"autoplay": false,
+									"volume": 0
+								}
+							}
+						}
+					}
+				},
+				"heartbeat": {
+					"properties": {
+						"meta": {
+							"data": {}
+						}
+					},
+					"utilities": {
+						"clip": {
+							"source": [
+								"Assets/Audio/heartbeat.wav"
 							],
 							"properties": {
 								"tags": [
@@ -59342,7 +59639,181 @@
 							"pool": [
 								32000,
 								32000,
-								8
+								12.8
+							],
+							"path": [
+								[
+									32000,
+									32000
+								],
+								[
+									32012,
+									32000
+								],
+								[
+									32024,
+									32000
+								],
+								[
+									32036,
+									32000
+								],
+								[
+									32036,
+									31988
+								],
+								[
+									32036,
+									31976
+								],
+								[
+									32024,
+									31976
+								],
+								[
+									32012,
+									31976
+								],
+								[
+									32000,
+									31976
+								],
+								[
+									31988,
+									31976
+								],
+								[
+									31976,
+									31976
+								],
+								[
+									31964,
+									31976
+								],
+								[
+									31964,
+									31964
+								],
+								[
+									31952,
+									31964
+								],
+								[
+									31952,
+									31952
+								],
+								[
+									31952,
+									31940
+								],
+								[
+									31952,
+									31928
+								],
+								[
+									31952,
+									31916
+								],
+								[
+									31952,
+									31904
+								],
+								[
+									31952,
+									31892
+								],
+								[
+									31964,
+									31892
+								],
+								[
+									31976,
+									31892
+								],
+								[
+									31988,
+									31892
+								],
+								[
+									32000,
+									31892
+								],
+								[
+									32000,
+									31880
+								],
+								[
+									32000,
+									31868
+								],
+								[
+									32012,
+									31868
+								],
+								[
+									32024,
+									31868
+								],
+								[
+									32036,
+									31868
+								],
+								[
+									32036,
+									31856
+								],
+								[
+									32036,
+									31844
+								],
+								[
+									32036,
+									31832
+								],
+								[
+									32036,
+									31820
+								],
+								[
+									32036,
+									31808
+								],
+								[
+									32024,
+									31808
+								],
+								[
+									32012,
+									31808
+								],
+								[
+									32000,
+									31808
+								],
+								[
+									31988,
+									31808
+								],
+								[
+									31976,
+									31808
+								],
+								[
+									31964,
+									31808
+								],
+								[
+									31964,
+									31820
+								],
+								[
+									31964,
+									31832
+								],
+								[
+									31964,
+									31844
+								]
 							]
 						},
 						"skies": [
@@ -63561,7 +64032,7 @@
 					}
 				},
 				"frame_sea": {
-					"content": "// The air and the water, as the viewer meets them: whether the eyes are under the surface, and what changes when they are. The haze goes blue\n// and thick, the sky is no longer there; all of it eases over a moment so that crossing the surface is not a cut. Indoors there is neither:\n// no sky, no sun, a dim warm haze, and the room's own lamps.\n// (This is one section of a script that has others after it: it must not return early.)\nconst P = dat('player'), G = dat('game');\nconst sea = G.sea;\nconst area = G.area || 'overworld';\n// Under the water of a place that has water of its own (the whirlpool of the crater, the pool in the chamber of the cavern) the eyes have what the sea's water gives: the haze goes blue and thick, and the sounds are muffled\n// (audio.js reads `uw`). `base` is the haze of the place, `atmo` what it is called when it has been set, `skyOn` whether it has a sky.\nconst waterHere = () => {\n\tconst x = P.position[0], z = P.position[2], eye = P.position[1] + P.eye;\n\tif (area === 'crater') {\n\t\tconst L = G.crater.lake, X = x - L.c[0], Z = z - L.c[1], R = Math.hypot(X, Z), PHI = (dat('whirl').rotation || [0, 0, 0])[1];\n\t\tconst sm = (a, b, v) => { const t = Math.min(1, Math.max(0, (v - a) / (b - a))); return t * t * (3 - 2 * t); };\n\t\t// the surface is the funnel and its five grooves, which turn with the mesh\n\t\treturn R < L.r ? L.y - L.depth * Math.pow(1 - R / L.r, L.k) + Math.sin(5 * (Math.atan2(Z, X) + PHI) + 6.5 * Math.log(R + 12)) * 3.2 * sm(10, 70, R) * (1 - sm(190, 250, R)) : null;\n\t}\n\tif (area === 'cave') { const pl = G.cave.pool; return Math.hypot(x - pl[0], z - pl[1]) < pl[2] && eye < 5 ? -0.35 : null; }\n\treturn null;\n};\nconst underWater = (base, dens, atmo, skyOn) => {\n\tconst wl = waterHere(), eye = P.position[1] + P.eye, target = wl != null && eye < wl ? 1 : 0;\n\tlet u = G.atmo === atmo || G.atmo === 'white' ? (G.uw || 0) : 0;\n\tu += (target - u) * Math.min(1, 16 * DT);\n\tif (Math.abs(target - u) < 0.01) u = target;\n\tif (G.atmo !== atmo || u !== (G.uw || 0)) {\n\t\tconst mixc = (a, b, t) => a.map((v, i) => +(v + (b[i] - v) * t).toFixed(4));\n\t\tcomp('world', 'settings', { fog: { color: mixc(base, sea.under.color, u), density: +(dens + (sea.under.density - dens) * u).toFixed(6) }, sky: skyOn && u < 0.5 });\n\t\tput('game', { atmo, uw: +u.toFixed(3) });\n\t}\n};\nconst inside = area !== 'overworld' && area !== 'intro' && area !== 'zarus' && area !== 'crater' && area !== 'cave';\nif (area === 'intro') {\n\t// the opening: a golden haze over a sea of clouds, with the sun and sky as they are\n\tif (G.atmo !== 'gold') {\n\t\tcomp('world', 'settings', { fog: { color: [0.98, 0.76, 0.42], density: 0.00032 }, sky: true });\n\t\tcomp('sun', 'light', { on: true });\n\t\tput('game', { atmo: 'gold', uw: 0 });\n\t}\n} else if (area === 'zarus') {\n\t// Zarus: a dim red sky of nothing, with the sun and the fill gone red\n\tif (G.atmo !== 'red') {\n\t\tcomp('world', 'settings', { fog: { color: [0.15, 0.022, 0.026], density: 0.00022 }, sky: true });\n\t\tcomp('sun', 'light', { on: true, color: [0.78, 0.28, 0.2] });\n\t\tcomp('skyfill', 'light', { color: [0.5, 0.1, 0.1], intensity: 0.75 });\n\t\tput('game', { atmo: 'red', uw: 0 });\n\t}\n} else if (area === 'crater') {\n\t// the crater: a pale, thick fog, and a dim light through it\n\tif (G.atmo !== 'mist') {\n\t\tcomp('sun', 'light', { on: true, color: [0.72, 0.78, 0.72] });\n\t\tcomp('skyfill', 'light', { color: [0.5, 0.58, 0.54], intensity: 0.85 });\n\t}\n\tunderWater([0.5, 0.58, 0.54], 0.0011, 'mist', true);\n} else if (area === 'cave') {\n\t// the cavern: black, with a thin dark haze, no sun and almost no ambient light: what there is to see by is the lamp the player carries (game.js) and what glows\n\tif (G.atmo !== 'cave') {\n\t\tcomp('sun', 'light', { on: false });\n\t\tcomp('skyfill', 'light', { intensity: 0.07, color: [0.4, 0.45, 0.6] });\n\t}\n\tunderWater([0.008, 0.01, 0.014], 0.012, 'cave', false);\n} else if (inside) {\n\tif (G.atmo !== 'in') {\n\t\tcomp('world', 'settings', { fog: { color: [0.07, 0.06, 0.06], density: 0.0007 }, sky: false });\n\t\tcomp('sun', 'light', { on: false });\n\t\tcomp('skyfill', 'light', { intensity: 0.5 });\n\t\tput('game', { atmo: 'in', uw: 0 });\n\t}\n} else {\n\tconst restore = G.atmo === 'in' || G.atmo === 'gold' || G.atmo === 'red' || G.atmo === 'white' || G.atmo === 'mist' || G.atmo === 'cave';\n\tif (restore) { comp('sun', 'light', { on: true, color: G.zl.sun }); comp('skyfill', 'light', { intensity: 0.9, color: G.zl.fill }); }\n\tconst eyeY = P.position[1] + P.eye;\n\tconst target = eyeY < sea.level ? 1 : 0;\n\tlet u = restore ? 0 : (G.uw || 0);\n\tu += (target - u) * Math.min(1, 16 * DT);\n\tif (Math.abs(target - u) < 0.01) u = target;\n\tif (u !== (G.uw || 0) || restore) {\n\t\tconst mixc = (a, b, t) => a.map((v, i) => +(v + (b[i] - v) * t).toFixed(4));\n\t\tcomp('world', 'settings', {\n\t\t\tfog: { color: mixc(sea.air.color, sea.under.color, u), density: +(sea.air.density + (sea.under.density - sea.air.density) * u).toFixed(6) },\n\t\t\tsky: u < 0.5\n\t\t});   // (the grading is left alone: changing it makes every material in the scene look again, and that was a stutter)\n\t\tput('game', { uw: +u.toFixed(3), atmo: 'out' });\n\t}\n}\n// the whiteout of the fall out of the opening: the haze goes white and thick and the sky goes with it (it is done with the fog, which a headset has as the screen does)\n{\n\tconst fw = G.fogW || 0;\n\tif (fw > 0.001) {\n\t\tconst gold = area === 'intro', dark = area === 'zarus', misty = area === 'crater', cavern = area === 'cave', baseColor = cavern ? [0.008, 0.01, 0.014] : gold ? [0.98, 0.76, 0.42] : dark ? [0.15, 0.022, 0.026] : misty ? [0.5, 0.58, 0.54] : sea.air.color, baseDensity = gold ? 0.00032 : dark ? 0.00022 : misty ? 0.0011 : cavern ? 0.012 : sea.air.density;\n\t\tconst toward = G.trC === 'red' ? [0.86, 0.05, 0.04] : G.trC === 'mist' ? [0.62, 0.7, 0.66] : G.trC === 'dark' ? [0.008, 0.01, 0.014] : [1, 1, 1];       // (the haze of a crossing into Zarus or out of it is red; that of the fall out of the opening is white)\n\t\tcomp('world', 'settings', { fog: { color: baseColor.map((v, i) => +(v + (toward[i] - v) * Math.min(1, fw * 1.3)).toFixed(4)), density: +(baseDensity + (0.02 - baseDensity) * fw * fw).toFixed(6) }, sky: fw < 0.25 });\n\t\tput('game', { atmo: 'white' });\n\t}\n}\nreturn done();\n",
+					"content": "// The air and the water, as the viewer meets them: whether the eyes are under the surface, and what changes when they are. The haze goes blue\n// and thick, the sky is no longer there; all of it eases over a moment so that crossing the surface is not a cut. Indoors there is neither:\n// no sky, no sun, a dim warm haze, and the room's own lamps.\n// (This is one section of a script that has others after it: it must not return early.)\nconst P = dat('player'), G = dat('game');\nconst sea = G.sea;\nconst area = G.area || 'overworld';\n// Under the water of a place that has water of its own (the whirlpool of the crater, the pool in the chamber of the cavern) the eyes have what the sea's water gives: the haze goes blue and thick, and the sounds are muffled\n// (audio.js reads `uw`). `base` is the haze of the place, `atmo` what it is called when it has been set, `skyOn` whether it has a sky.\nconst waterHere = () => {\n\tconst x = P.position[0], z = P.position[2], eye = P.position[1] + P.eye;\n\tif (area === 'crater') {\n\t\tconst L = G.crater.lake, X = x - L.c[0], Z = z - L.c[1], R = Math.hypot(X, Z), PHI = (dat('whirl').rotation || [0, 0, 0])[1];\n\t\tconst sm = (a, b, v) => { const t = Math.min(1, Math.max(0, (v - a) / (b - a))); return t * t * (3 - 2 * t); };\n\t\t// the surface is the funnel and its five grooves, which turn with the mesh\n\t\treturn R < L.r ? L.y - L.depth * Math.pow(1 - R / L.r, L.k) + Math.sin(5 * (Math.atan2(Z, X) + PHI) + 6.5 * Math.log(R + 12)) * 3.2 * sm(10, 70, R) * (1 - sm(190, 250, R)) : null;\n\t}\n\tif (area === 'cave') { const pl = G.cave.pool; return Math.hypot(x - pl[0], z - pl[1]) < pl[2] && eye < 5 ? -0.35 : null; }\n\treturn null;\n};\nconst underWater = (base, dens, atmo, skyOn) => {\n\tconst wl = waterHere(), eye = P.position[1] + P.eye, target = wl != null && eye < wl ? 1 : 0;\n\tlet u = G.atmo === atmo || G.atmo === 'white' ? (G.uw || 0) : 0;\n\tu += (target - u) * Math.min(1, 16 * DT);\n\tif (Math.abs(target - u) < 0.01) u = target;\n\tif (G.atmo !== atmo || u !== (G.uw || 0)) {\n\t\tconst mixc = (a, b, t) => a.map((v, i) => +(v + (b[i] - v) * t).toFixed(4));\n\t\tcomp('world', 'settings', { fog: { color: mixc(base, sea.under.color, u), density: +(dens + (sea.under.density - dens) * u).toFixed(6) }, sky: skyOn && u < 0.5 });\n\t\tput('game', { atmo, uw: +u.toFixed(3) });\n\t}\n};\nconst inside = area !== 'overworld' && area !== 'intro' && area !== 'zarus' && area !== 'crater' && area !== 'cave';\nif (area === 'intro') {\n\t// the opening: a golden haze over a sea of clouds, with the sun and sky as they are\n\tif (G.atmo !== 'gold') {\n\t\tcomp('world', 'settings', { fog: { color: [0.98, 0.76, 0.42], density: 0.00032 }, sky: true });\n\t\tcomp('sun', 'light', { on: true });\n\t\tput('game', { atmo: 'gold', uw: 0 });\n\t}\n} else if (area === 'zarus') {\n\t// Zarus: a dim red sky of nothing, with the sun and the fill gone red\n\tif (G.atmo !== 'red') {\n\t\tcomp('world', 'settings', { fog: { color: [0.15, 0.022, 0.026], density: 0.00022 }, sky: true });\n\t\tcomp('sun', 'light', { on: true, color: [0.78, 0.28, 0.2] });\n\t\tcomp('skyfill', 'light', { color: [0.5, 0.1, 0.1], intensity: 0.75 });\n\t\tput('game', { atmo: 'red', uw: 0 });\n\t}\n} else if (area === 'crater') {\n\t// the crater: a pale, thick fog, and a dim light through it\n\tif (G.atmo !== 'mist') {\n\t\tcomp('sun', 'light', { on: true, color: [0.72, 0.78, 0.72] });\n\t\tcomp('skyfill', 'light', { color: [0.5, 0.58, 0.54], intensity: 0.85 });\n\t}\n\tunderWater([0.5, 0.58, 0.54], 0.0011, 'mist', true);\n} else if (area === 'cave') {\n\t// the cavern: black, with a thin dark haze, no sun and almost no ambient light: what there is to see by is the lamp the player carries (game.js) and what glows\n\tif (G.atmo !== 'cave') {\n\t\tcomp('sun', 'light', { on: false });\n\t\tcomp('skyfill', 'light', { intensity: 0.07, color: [0.4, 0.45, 0.6] });\n\t}\n\tunderWater([0.008, 0.01, 0.014], 0.012, 'cave', false);\n} else if (inside) {\n\tif (G.atmo !== 'in') {\n\t\tcomp('world', 'settings', { fog: { color: [0.07, 0.06, 0.06], density: 0.0007 }, sky: false });\n\t\tcomp('sun', 'light', { on: false });\n\t\tcomp('skyfill', 'light', { intensity: 0.5 });\n\t\tput('game', { atmo: 'in', uw: 0 });\n\t}\n} else {\n\tconst restore = G.atmo === 'in' || G.atmo === 'gold' || G.atmo === 'red' || G.atmo === 'white' || G.atmo === 'mist' || G.atmo === 'cave';\n\tif (restore) { comp('sun', 'light', { on: true, color: G.zl.sun }); comp('skyfill', 'light', { intensity: 0.9, color: G.zl.fill }); }\n\tconst eyeY = P.position[1] + P.eye;\n\tconst target = eyeY < sea.level ? 1 : 0;\n\tlet u = restore ? 0 : (G.uw || 0);\n\tu += (target - u) * Math.min(1, 16 * DT);\n\tif (Math.abs(target - u) < 0.01) u = target;\n\tif (u !== (G.uw || 0) || restore) {\n\t\tconst mixc = (a, b, t) => a.map((v, i) => +(v + (b[i] - v) * t).toFixed(4));\n\t\tcomp('world', 'settings', {\n\t\t\tfog: { color: mixc(sea.air.color, sea.under.color, u), density: +(sea.air.density + (sea.under.density - sea.air.density) * u).toFixed(6) },\n\t\t\tsky: u < 0.5\n\t\t});   // (the grading is left alone: changing it makes every material in the scene look again, and that was a stutter)\n\t\tput('game', { uw: +u.toFixed(3), atmo: 'out' });\n\t}\n}\n// the whiteout of the fall out of the opening: the haze goes white and thick and the sky goes with it (it is done with the fog, which a headset has as the screen does)\n{\n\tconst fw = G.fogW || 0;\n\tif (fw > 0.001) {\n\t\tconst gold = area === 'intro', dark = area === 'zarus', misty = area === 'crater', cavern = area === 'cave', baseColor = cavern ? [0.008, 0.01, 0.014] : gold ? [0.98, 0.76, 0.42] : dark ? [0.15, 0.022, 0.026] : misty ? [0.5, 0.58, 0.54] : sea.air.color, baseDensity = gold ? 0.00032 : dark ? 0.00022 : misty ? 0.0011 : cavern ? 0.012 : sea.air.density;\n\t\t// the crossings of the crater and the cavern (down the whirlpool, through the door, and back out) close the view completely at their height, with nothing to be seen at all (a headset has the haze, not a screen laid\n\t\t// over it): the density goes up by the same factor at each step, so that the thickening is felt from its first moment, and the same way down\n\t\tconst thick = G.trA === 'crater' || G.trA === 'craterOut' || G.trA === 'cave' || G.trA === 'heart';\n\t\tconst toward = G.trC === 'red' ? [0.86, 0.05, 0.04] : G.trC === 'mist' ? [0.62, 0.7, 0.66] : G.trC === 'dark' ? [0.008, 0.01, 0.014] : [1, 1, 1];       // (the haze of a crossing into Zarus or out of it is red; that of the fall out of the opening is white)\n\t\tcomp('world', 'settings', { fog: { color: baseColor.map((v, i) => +(v + (toward[i] - v) * Math.min(1, fw * 1.3)).toFixed(4)), density: +(thick ? baseDensity * Math.pow(2.5 / baseDensity, fw) : baseDensity + (0.02 - baseDensity) * fw * fw).toFixed(6) }, sky: fw < 0.25 });\n\t\tput('game', { atmo: 'white' });\n\t}\n}\nreturn done();\n",
 					"properties": {
 						"tags": [
 							"script",
@@ -63673,7 +64144,7 @@
 					}
 				},
 				"frame_audio": {
-					"content": "// Sound. Playback is a consumable command; the wind follows speed; two exploring themes take turns, and a battle theme\r\n// swells in underneath them whenever something with teeth is close.\r\nconst P = dat('player'), G = dat('game');\r\nconst display = E.utilities.display.properties.state;\r\nconst A = get('audio');\r\nconst clip = name => A.packages[name].utilities.clip.properties.state;\r\nconst ready = name => { const s = clip(name); return s && s.loaded; };\r\nconst meta = A.properties.meta.data;\r\n\r\n// how dangerous is it? dragons close in count most; bats count a little\r\nlet threat = 0;\r\nfor (const id of Object.keys(get('enemies').packages)) {\r\n\tconst e = dat('enemies.' + id);\r\n\tif (!e.alive || e.state !== 'chase') continue;\r\n\tconst dist = len(sub(e.position, P.position));\r\n\tthreat = Math.max(threat, e.kind === 'dragon' || e.wyrm ? clamp(1 - dist / 1100, 0, 1) : clamp(0.6 - dist / 1500, 0, 0.6));\r\n}\r\nconst mood = clamp((meta.mood || 0) + (threat > 0.15 ? 0.45 : -0.18) * DT, 0, 1);\r\n\r\n// What is heard depends on where the player is: the title screen has a theme of its own and nothing else; the world's sounds begin when\r\n// play does, are lowered under the pause menu, and are silent while a place is loading. Each level eases toward its target.\r\nconst mode = G.mode;\r\nconst worldWant = (mode === 'play' || mode === 'talk') ? 1 : mode === 'menu' ? 0.25 : 0;\r\nconst menuWant = (mode === 'splash' || mode === 'title' || mode === 'loading' && !meta.started) ? 1 : 0;\r\nconst worldVol = (meta.worldVol == null ? 0 : meta.worldVol) + (worldWant - (meta.worldVol == null ? 0 : meta.worldVol)) * Math.min(1, 2.5 * Math.max(DT, 0.016));\r\nconst menuVol = (meta.menuVol == null ? 0 : meta.menuVol) + (menuWant - (meta.menuVol == null ? 0 : meta.menuVol)) * Math.min(1, 1.6 * Math.max(DT, 0.016));\r\n// the opening and Zarus each have a theme of their own: it is brought up where the world's is put away, and begun from its first note whenever the place is entered\r\nconst area = G.area || 'overworld', ease = (cur, want, rate) => (cur == null ? 0 : cur) + (want - (cur == null ? 0 : cur)) * Math.min(1, rate * Math.max(DT, 0.016));\r\nconst introVol = ease(meta.introVol, area === 'intro' ? worldWant : 0, 1.8), zarusVol = ease(meta.zarusVol, area === 'zarus' ? worldWant : 0, 1.8), craterVol = ease(meta.craterVol, area === 'crater' || area === 'cave' ? worldWant : 0, 1.8), placeVol = Math.max(introVol, zarusVol, craterVol);\r\nput('audio', { worldVol, menuVol, introVol, zarusVol, craterVol });\r\n\r\nif (display.gesture && !meta.menuOn && ready('menu')) {\r\n\tput('audio', { menuOn: true });\r\n\tcomp('audio.menu', 'clip', { play: true });\r\n}\r\nif (meta.menuOn) {\r\n\tcomp('audio.menu', 'clip', { volume: +(0.55 * menuVol).toFixed(3) });\r\n\tconst mt = clip('menu');\r\n\tif (mt && mt.loaded && !mt.playing && menuVol > 0.02) comp('audio.menu', 'clip', { play: true });\r\n}\r\n\r\nif (mode === 'play' && !meta.started && ready('musicA') && ready('musicB') && ready('battle') && ready('wind')) {\r\n\tconst calmFirst = (G.intro || 0) > 0;        // the opening begins with the quiet theme, and the fall into the world with the heroic one\r\n\tput('audio', { started: true, next: calmFirst ? 1 : 0 });\r\n\tcomp(calmFirst ? 'audio.musicB' : 'audio.musicA', 'clip', { play: true });\r\n\tcomp('audio.battle', 'clip', { play: true });\r\n\tcomp('audio.wind', 'clip', { play: true });\r\n\tput('audio', { next: calmFirst ? 0 : 1 });\r\n}\r\n// the fall: the heroic theme begins again from its first note, whatever was playing\r\n// Both themes are stopped, and the heroic one is begun a moment later (not in the same frame: what a clip says it is doing is last frame's, and the rule above that begins the next theme when\r\n// none is playing would take the silence it sees for a gap and begin a second over it), and no other begins for a while.\r\nif (G.cue === 'heroic') {\r\n\tcomp('audio.musicA', 'clip', { stop: true });\r\n\tcomp('audio.musicB', 'clip', { stop: true });\r\n\tput('audio', { next: 1, cueAt: T.elapsed, hold: T.elapsed + 4 });\r\n\tput('game', { cue: '' });\r\n}\r\nif (meta.cueAt > 0 && T.elapsed - meta.cueAt > 0.4) {\r\n\tcomp('audio.musicA', 'clip', { seek: 0, play: true });\r\n\tput('audio', { cueAt: 0, hold: T.elapsed + 4 });\r\n}\r\n\r\nif (meta.started) {\r\n\tconst speed = P.flying ? P.speed : P.speed * 0.2;\r\n\tconst under = G.uw || 0;       // under the sea the world's sounds are muffled\r\n\tcomp('audio.wind', 'clip', {\r\n\t\tvolume: clamp(0.06 + speed / 270 * 0.75 + (P.flying ? 0.08 : 0), 0.05, 0.9) * (1 - under * 0.9) * worldVol,\r\n\t\trate: 0.8 + clamp(speed / 270, 0, 1) * 0.6\r\n\t});\r\n\tconst w = clip('wind');\r\n\tif (w && w.loaded && !w.playing) comp('audio.wind', 'clip', { play: true });\r\n\r\n\t// the explore themes alternate; the battle theme loops and is only heard when the mood is up\r\n\tconst a = clip('musicA'), b = clip('musicB');\r\n\tif (a && b && !a.playing && !b.playing && worldVol > 0.05 && T.elapsed > (meta.hold || 0)) {\r\n\t\tcomp(meta.next ? 'audio.musicB' : 'audio.musicA', 'clip', { play: true });\r\n\t\tput('audio', { next: meta.next ? 0 : 1 });\r\n\t}\r\n\tconst calm = 0.5 * (1 - mood * 0.9) * (1 - under * 0.55) * worldVol * (1 - placeVol);\r\n\tcomp('audio.musicA', 'clip', { volume: calm });\r\n\tcomp('audio.musicB', 'clip', { volume: calm });\r\n\tcomp('audio.battle', 'clip', { volume: 0.62 * mood * worldVol * (1 - placeVol) });\r\n\tfor (const [name, key, want, vol, gain] of [['musicIntro', 'introOn', area === 'intro', introVol, 0.6], ['musicZarus', 'zarusOn', area === 'zarus', zarusVol, 1], ['musicCrater', 'craterOn', area === 'crater' || area === 'cave', craterVol, 1.0 * (1 - mood * 0.9)]]) {\r\n\t\tif (!ready(name)) continue;\r\n\t\tif (want && !meta[key]) { comp('audio.' + name, 'clip', { seek: 0, play: true }); put('audio', { [key]: true }); }\r\n\t\telse if (!want && vol < 0.02 && meta[key]) { comp('audio.' + name, 'clip', { stop: true }); put('audio', { [key]: false }); }\r\n\t\tcomp('audio.' + name, 'clip', { volume: +(gain * vol * (1 - under * 0.55)).toFixed(3) });\r\n\t}\r\n\t// the crater's battle theme is under its music, as the world's is under the world's: it loops, and is heard as the mood goes up\r\n\tif (ready('battleCrater')) {\r\n\t\tcomp('audio.battleCrater', 'clip', { volume: +(0.9 * mood * craterVol).toFixed(3) });\r\n\t\tconst cb = clip('battleCrater');\r\n\t\tif (!cb.playing && craterVol > 0.02) comp('audio.battleCrater', 'clip', { seek: 0, play: true });\r\n\t\telse if (cb.playing && craterVol < 0.02) comp('audio.battleCrater', 'clip', { stop: true });\r\n\t}\r\n\tconst bt = clip('battle');\r\n\tif (bt && bt.loaded && !bt.playing) comp('audio.battle', 'clip', { play: true });\r\n}\r\nput('audio', { mood });\r\n\r\nif (P.fire === 1) comp('audio.shot', 'clip', { play: true });\r\nif (G.hurtEvent) { comp('audio.hurt', 'clip', { play: true }); put('game', { hurtEvent: 0 }); }\r\nif (G.roar) { comp('audio.roar', 'clip', { play: true }); put('game', { roar: 0 }); }\r\nif (G.hitEvent) { comp('audio.hit', 'clip', { play: true }); put('game', { hitEvent: 0 }); }\r\nif (P.evStep) comp('audio.step', 'clip', { play: true, volume: 0.22 + hash(T.frame) * 0.12, rate: 0.9 + hash(T.frame * 3) * 0.25 });\r\nif (P.evLand > 0) comp('audio.land', 'clip', { play: true, volume: clamp(P.evLand, 0.3, 1) });\r\nif (G.sfx) { if (A.packages[G.sfx]) comp('audio.' + G.sfx, 'clip', { play: true }); put('game', { sfx: '' }); }\r\nreturn done();\r\n",
+					"content": "// Sound. Playback is a consumable command; the wind follows speed; two exploring themes take turns, and a battle theme\r\n// swells in underneath them whenever something with teeth is close.\r\nconst P = dat('player'), G = dat('game');\r\nconst display = E.utilities.display.properties.state;\r\nconst A = get('audio');\r\nconst clip = name => A.packages[name].utilities.clip.properties.state;\r\nconst ready = name => { const s = clip(name); return s && s.loaded; };\r\nconst meta = A.properties.meta.data;\r\n\r\n// how dangerous is it? dragons close in count most; bats count a little\r\nlet threat = 0;\r\nfor (const id of Object.keys(get('enemies').packages)) {\r\n\tconst e = dat('enemies.' + id);\r\n\tif (!e.alive || e.state !== 'chase') continue;\r\n\tconst dist = len(sub(e.position, P.position));\r\n\tthreat = Math.max(threat, e.kind === 'dragon' || e.wyrm ? clamp(1 - dist / 1100, 0, 1) : clamp(0.6 - dist / 1500, 0, 0.6));\r\n}\r\nconst mood = clamp((meta.mood || 0) + (threat > 0.15 ? 0.45 : -0.18) * DT, 0, 1);\r\n\r\n// What is heard depends on where the player is: the title screen has a theme of its own and nothing else; the world's sounds begin when\r\n// play does, are lowered under the pause menu, and are silent while a place is loading. Each level eases toward its target.\r\nconst mode = G.mode;\r\nconst worldWant = (mode === 'play' || mode === 'talk') ? 1 : mode === 'menu' ? 0.25 : 0;\r\nconst menuWant = (mode === 'splash' || mode === 'title' || mode === 'loading' && !meta.started) ? 1 : 0;\r\nconst worldVol = (meta.worldVol == null ? 0 : meta.worldVol) + (worldWant - (meta.worldVol == null ? 0 : meta.worldVol)) * Math.min(1, 2.5 * Math.max(DT, 0.016));\r\nconst menuVol = (meta.menuVol == null ? 0 : meta.menuVol) + (menuWant - (meta.menuVol == null ? 0 : meta.menuVol)) * Math.min(1, 1.6 * Math.max(DT, 0.016));\r\n// the opening and Zarus each have a theme of their own: it is brought up where the world's is put away, and begun from its first note whenever the place is entered\r\nconst area = G.area || 'overworld', ease = (cur, want, rate) => (cur == null ? 0 : cur) + (want - (cur == null ? 0 : cur)) * Math.min(1, rate * Math.max(DT, 0.016));\r\nconst introVol = ease(meta.introVol, area === 'intro' ? worldWant : 0, 1.8), zarusVol = ease(meta.zarusVol, area === 'zarus' ? worldWant : 0, 1.8), craterVol = ease(meta.craterVol, area === 'crater' ? worldWant : 0, 1.8), caveVol = ease(meta.caveVol, area === 'cave' ? worldWant : 0, 1.8);\r\n// which place the player is in, apart from how loud it is (the pause menu lowers every level, and the world's music must not come up in the place the lowered ones leave): the world's own sounds give way to it\r\nconst placeVol = ease(meta.placeVol, area !== 'overworld' ? 1 : 0, 1.8), windFly = ease(meta.windFly, P.flying ? 1 : 0, 4);\r\n// the roar of the whirlpool is heard in the first layer of the crater and nowhere else (not in the layers under it, and not in the world after it): it is louder the nearer the player is to the water, and\r\n// is let go (stopped) when it has faded out, so that it is not left running\r\nconst whirlWant = area === 'crater' && G.crater && G.crater.lake ? worldWant * (0.12 + 0.88 * (1 - clamp((Math.hypot(P.position[0] - G.crater.lake.c[0], P.position[2] - G.crater.lake.c[1]) - 120) / 1300, 0, 1))) : 0;\r\nconst whirlVol = ease(meta.whirlVol, whirlWant, area === 'crater' ? 1.5 : 6);\r\n// in the labyrinth the tune gives way to a heartbeat as the true path goes on: how far along it the player is (the last room counts as the end), and so how much of the heartbeat is heard\r\nlet caveP = 0;\r\nif (area === 'cave' && G.cave) {\r\n\tif (P.position[0] > G.cave.at[0] + 500) caveP = 1;\r\n\telse { let best = 1e9; G.cave.path.forEach((q, k) => { const d = Math.hypot(P.position[0] - q[0], P.position[2] - q[1]); if (d < best) { best = d; caveP = k / (G.cave.path.length - 1); } }); }\r\n}\r\nconst beatVol = ease(meta.beatVol, area === 'cave' ? worldWant * clamp((caveP - 0.5) / 0.3, 0, 1) : 0, 1.2);\r\nput('audio', { placeVol, windFly, worldVol, menuVol, introVol, zarusVol, craterVol, caveVol, beatVol, whirlVol });\r\n\r\nif (display.gesture && !meta.menuOn && ready('menu')) {\r\n\tput('audio', { menuOn: true });\r\n\tcomp('audio.menu', 'clip', { play: true });\r\n}\r\nif (meta.menuOn) {\r\n\tcomp('audio.menu', 'clip', { volume: +(0.55 * menuVol).toFixed(3) });\r\n\tconst mt = clip('menu');\r\n\tif (mt && mt.loaded && !mt.playing && menuVol > 0.02) comp('audio.menu', 'clip', { play: true });\r\n}\r\n\r\nif (mode === 'play' && !meta.started && ready('musicA') && ready('musicB') && ready('battle') && ready('wind')) {\r\n\tconst calmFirst = (G.intro || 0) > 0;        // the opening begins with the quiet theme, and the fall into the world with the heroic one\r\n\tput('audio', { started: true, next: calmFirst ? 1 : 0 });\r\n\tcomp(calmFirst ? 'audio.musicB' : 'audio.musicA', 'clip', { play: true });\r\n\tcomp('audio.battle', 'clip', { play: true });\r\n\tcomp('audio.wind', 'clip', { play: true });\r\n\tput('audio', { next: calmFirst ? 0 : 1 });\r\n}\r\n// the fall: the heroic theme begins again from its first note, whatever was playing\r\n// Both themes are stopped, and the heroic one is begun a moment later (not in the same frame: what a clip says it is doing is last frame's, and the rule above that begins the next theme when\r\n// none is playing would take the silence it sees for a gap and begin a second over it), and no other begins for a while.\r\nif (G.cue === 'heroic') {\r\n\tcomp('audio.musicA', 'clip', { stop: true });\r\n\tcomp('audio.musicB', 'clip', { stop: true });\r\n\tput('audio', { next: 1, cueAt: T.elapsed, hold: T.elapsed + 4 });\r\n\tput('game', { cue: '' });\r\n}\r\nif (meta.cueAt > 0 && T.elapsed - meta.cueAt > 0.4) {\r\n\tcomp('audio.musicA', 'clip', { seek: 0, play: true });\r\n\tput('audio', { cueAt: 0, hold: T.elapsed + 4 });\r\n}\r\n\r\nif (meta.started) {\r\n\tconst speed = P.flying ? P.speed : P.speed * 0.2;\r\n\tconst under = G.uw || 0;       // under the sea the world's sounds are muffled\r\n\tcomp('audio.wind', 'clip', {\r\n\t\tvolume: clamp(0.06 + speed / 270 * 0.75 + (P.flying ? 0.08 : 0), 0.05, 0.9) * (1 - under * 0.9) * worldVol * (1 - Math.max(craterVol, caveVol) * (1 - windFly)),\r\n\t\trate: 0.8 + clamp(speed / 270, 0, 1) * 0.6\r\n\t});\r\n\tconst w = clip('wind');\r\n\tif (w && w.loaded && !w.playing) comp('audio.wind', 'clip', { play: true });\r\n\r\n\t// the explore themes alternate; the battle theme loops and is only heard when the mood is up\r\n\tconst a = clip('musicA'), b = clip('musicB');\r\n\tif (a && b && !a.playing && !b.playing && worldVol > 0.05 && T.elapsed > (meta.hold || 0)) {\r\n\t\tcomp(meta.next ? 'audio.musicB' : 'audio.musicA', 'clip', { play: true });\r\n\t\tput('audio', { next: meta.next ? 0 : 1 });\r\n\t}\r\n\tconst calm = 0.5 * (1 - mood * 0.9) * (1 - under * 0.55) * worldVol * (1 - placeVol);\r\n\tcomp('audio.musicA', 'clip', { volume: calm });\r\n\tcomp('audio.musicB', 'clip', { volume: calm });\r\n\tcomp('audio.battle', 'clip', { volume: 0.62 * mood * worldVol * (1 - placeVol) });\r\n\tfor (const [name, key, want, vol, gain] of [['musicIntro', 'introOn', area === 'intro', introVol, 0.6], ['musicZarus', 'zarusOn', area === 'zarus', zarusVol, 1], ['musicCrater', 'craterOn', area === 'crater', craterVol, 1.0 * (1 - mood * 0.9)], ['musicLabyrinth', 'labyOn', area === 'cave', caveVol, 0.9 * (1 - beatVol)]]) {\r\n\t\tif (!ready(name)) continue;\r\n\t\tif (want && !meta[key]) { comp('audio.' + name, 'clip', { seek: 0, play: true }); put('audio', { [key]: true }); }\r\n\t\telse if (!want && vol < 0.02 && meta[key]) { comp('audio.' + name, 'clip', { stop: true }); put('audio', { [key]: false }); }\r\n\t\tcomp('audio.' + name, 'clip', { volume: +(gain * vol * (1 - under * 0.55)).toFixed(3) });\r\n\t}\r\n\tif (ready('whirlpool')) {\r\n\t\tconst wc = clip('whirlpool');\r\n\t\tif (whirlVol > 0.01 && !wc.playing) comp('audio.whirlpool', 'clip', { seek: 0, play: true });\r\n\t\telse if (whirlVol <= 0.01 && wc.playing) comp('audio.whirlpool', 'clip', { stop: true });\r\n\t\tcomp('audio.whirlpool', 'clip', { volume: +(0.5 * whirlVol * (1 - under * 0.55)).toFixed(3) });\r\n\t}\r\n\tif (ready('heartbeat')) {\r\n\t\tconst hc = clip('heartbeat');\r\n\t\tif (beatVol > 0.01 && !hc.playing) comp('audio.heartbeat', 'clip', { seek: 0, play: true });\r\n\t\telse if (beatVol <= 0.01 && hc.playing) comp('audio.heartbeat', 'clip', { stop: true });\r\n\t\tcomp('audio.heartbeat', 'clip', { volume: +(1.0 * beatVol * (1 - under * 0.55)).toFixed(3) });\r\n\t}\r\n\t// the crater's battle theme is under its music, as the world's is under the world's: it loops, and is heard as the mood goes up\r\n\tif (ready('battleCrater')) {\r\n\t\tcomp('audio.battleCrater', 'clip', { volume: +(0.9 * mood * craterVol).toFixed(3) });\r\n\t\tconst cb = clip('battleCrater');\r\n\t\tif (!cb.playing && craterVol > 0.02) comp('audio.battleCrater', 'clip', { seek: 0, play: true });\r\n\t\telse if (cb.playing && craterVol < 0.02) comp('audio.battleCrater', 'clip', { stop: true });\r\n\t}\r\n\tconst bt = clip('battle');\r\n\tif (bt && bt.loaded && !bt.playing) comp('audio.battle', 'clip', { play: true });\r\n}\r\nput('audio', { mood });\r\n\r\nif (P.fire === 1) comp('audio.shot', 'clip', { play: true });\r\nif (G.hurtEvent) { comp('audio.hurt', 'clip', { play: true }); put('game', { hurtEvent: 0 }); }\r\nif (G.roar) { comp('audio.roar', 'clip', { play: true }); put('game', { roar: 0 }); }\r\nif (G.hitEvent) { comp('audio.hit', 'clip', { play: true }); put('game', { hitEvent: 0 }); }\r\nif (P.evStep) comp('audio.step', 'clip', { play: true, volume: 0.22 + hash(T.frame) * 0.12, rate: 0.9 + hash(T.frame * 3) * 0.25 });\r\nif (P.evLand > 0) comp('audio.land', 'clip', { play: true, volume: clamp(P.evLand, 0.3, 1) });\r\nif (G.sfx) { if (A.packages[G.sfx]) comp('audio.' + G.sfx, 'clip', { play: true }); put('game', { sfx: '' }); }\r\nreturn done();\r\n",
 					"properties": {
 						"tags": [
 							"script",

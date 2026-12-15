@@ -91,72 +91,6 @@
 				}
 			},
 			"packages": {
-				"broad_c": {
-					"properties": {
-						"meta": {
-							"data": {
-								"position": [
-									0,
-									0,
-									0
-								]
-							},
-							"tags": [
-								"solid"
-							]
-						}
-					},
-					"utilities": {
-						"scatter": {
-							"properties": {
-								"tags": [
-									"scatter",
-									"telos-ace"
-								],
-								"data": {
-									"table": "Assets/Scatter/tide_broad_c.bin",
-									"chunk": 256,
-									"lods": [
-										{
-											"source": [
-												"Assets/Models/Flora/island3_lod0.glb"
-											],
-											"range": 90
-										},
-										{
-											"source": [
-												"Assets/Models/Flora/island3_lod1.glb"
-											],
-											"range": 300
-										},
-										{
-											"source": [
-												"Assets/Models/Flora/island3_lod2.glb"
-											],
-											"range": 800
-										},
-										{
-											"source": [
-												"Assets/Models/Flora/island3_lod3.glb"
-											],
-											"range": 2200,
-											"merge": 4
-										}
-									],
-									"collide": {
-										"radius": 0.4,
-										"height": 7,
-										"crown": {
-											"radius": 2.8,
-											"base": 2,
-											"height": 4.5
-										}
-									}
-								}
-							}
-						}
-					}
-				},
 				"broad_j": {
 					"properties": {
 						"meta": {
@@ -611,7 +545,7 @@
 						}
 					}
 				},
-				"mossrock": {
+				"mossrock0": {
 					"properties": {
 						"meta": {
 							"data": {
@@ -634,33 +568,318 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/tide_mossrock.bin",
+									"table": "Assets/Scatter/tide_mossrock0.bin",
 									"chunk": 128,
 									"lods": [
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a_lod0m.glb"
+												"Assets/Models/Flora/mossrock_a0_lod0m.glb"
 											],
 											"range": 110
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a_lod1.glb"
+												"Assets/Models/Flora/mossrock_a0_lod1.glb"
 											],
 											"range": 260
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a_lod2.glb"
+												"Assets/Models/Flora/mossrock_a0_lod2.glb"
 											],
 											"range": 800,
 											"merge": 4
 										}
 									],
 									"collide": {
-										"radius": 3.4,
-										"base": -0.5,
-										"height": 1.6
+										"radius": 1.38,
+										"base": -0.57,
+										"height": 1.2
+									},
+									"align": 1
+								}
+							}
+						}
+					}
+				},
+				"mossrock1": {
+					"properties": {
+						"meta": {
+							"data": {
+								"position": [
+									0,
+									0,
+									0
+								]
+							},
+							"tags": [
+								"solid"
+							]
+						}
+					},
+					"utilities": {
+						"scatter": {
+							"properties": {
+								"tags": [
+									"scatter",
+									"telos-ace"
+								],
+								"data": {
+									"table": "Assets/Scatter/tide_mossrock1.bin",
+									"chunk": 128,
+									"lods": [
+										{
+											"source": [
+												"Assets/Models/Flora/mossrock_a1_lod0m.glb"
+											],
+											"range": 110
+										},
+										{
+											"source": [
+												"Assets/Models/Flora/mossrock_a1_lod1.glb"
+											],
+											"range": 260
+										},
+										{
+											"source": [
+												"Assets/Models/Flora/mossrock_a1_lod2.glb"
+											],
+											"range": 800,
+											"merge": 4
+										}
+									],
+									"collide": {
+										"radius": 1.65,
+										"base": -0.64,
+										"height": 1.46
+									},
+									"align": 1
+								}
+							}
+						}
+					}
+				},
+				"mossrock2": {
+					"properties": {
+						"meta": {
+							"data": {
+								"position": [
+									0,
+									0,
+									0
+								]
+							},
+							"tags": [
+								"solid"
+							]
+						}
+					},
+					"utilities": {
+						"scatter": {
+							"properties": {
+								"tags": [
+									"scatter",
+									"telos-ace"
+								],
+								"data": {
+									"table": "Assets/Scatter/tide_mossrock2.bin",
+									"chunk": 128,
+									"lods": [
+										{
+											"source": [
+												"Assets/Models/Flora/mossrock_a2_lod0m.glb"
+											],
+											"range": 110
+										},
+										{
+											"source": [
+												"Assets/Models/Flora/mossrock_a2_lod1.glb"
+											],
+											"range": 260
+										},
+										{
+											"source": [
+												"Assets/Models/Flora/mossrock_a2_lod2.glb"
+											],
+											"range": 800,
+											"merge": 4
+										}
+									],
+									"collide": {
+										"radius": 1.54,
+										"base": -0.47,
+										"height": 1.26
+									},
+									"align": 1
+								}
+							}
+						}
+					}
+				},
+				"mossrock3": {
+					"properties": {
+						"meta": {
+							"data": {
+								"position": [
+									0,
+									0,
+									0
+								]
+							},
+							"tags": [
+								"solid"
+							]
+						}
+					},
+					"utilities": {
+						"scatter": {
+							"properties": {
+								"tags": [
+									"scatter",
+									"telos-ace"
+								],
+								"data": {
+									"table": "Assets/Scatter/tide_mossrock3.bin",
+									"chunk": 128,
+									"lods": [
+										{
+											"source": [
+												"Assets/Models/Flora/mossrock_a3_lod0m.glb"
+											],
+											"range": 110
+										},
+										{
+											"source": [
+												"Assets/Models/Flora/mossrock_a3_lod1.glb"
+											],
+											"range": 260
+										},
+										{
+											"source": [
+												"Assets/Models/Flora/mossrock_a3_lod2.glb"
+											],
+											"range": 800,
+											"merge": 4
+										}
+									],
+									"collide": {
+										"radius": 1.11,
+										"base": -0.66,
+										"height": 1.76
+									},
+									"align": 1
+								}
+							}
+						}
+					}
+				},
+				"mossrock4": {
+					"properties": {
+						"meta": {
+							"data": {
+								"position": [
+									0,
+									0,
+									0
+								]
+							},
+							"tags": [
+								"solid"
+							]
+						}
+					},
+					"utilities": {
+						"scatter": {
+							"properties": {
+								"tags": [
+									"scatter",
+									"telos-ace"
+								],
+								"data": {
+									"table": "Assets/Scatter/tide_mossrock4.bin",
+									"chunk": 128,
+									"lods": [
+										{
+											"source": [
+												"Assets/Models/Flora/mossrock_a4_lod0m.glb"
+											],
+											"range": 110
+										},
+										{
+											"source": [
+												"Assets/Models/Flora/mossrock_a4_lod1.glb"
+											],
+											"range": 260
+										},
+										{
+											"source": [
+												"Assets/Models/Flora/mossrock_a4_lod2.glb"
+											],
+											"range": 800,
+											"merge": 4
+										}
+									],
+									"collide": {
+										"radius": 1.37,
+										"base": -0.52,
+										"height": 1.25
+									},
+									"align": 1
+								}
+							}
+						}
+					}
+				},
+				"mossrock5": {
+					"properties": {
+						"meta": {
+							"data": {
+								"position": [
+									0,
+									0,
+									0
+								]
+							},
+							"tags": [
+								"solid"
+							]
+						}
+					},
+					"utilities": {
+						"scatter": {
+							"properties": {
+								"tags": [
+									"scatter",
+									"telos-ace"
+								],
+								"data": {
+									"table": "Assets/Scatter/tide_mossrock5.bin",
+									"chunk": 128,
+									"lods": [
+										{
+											"source": [
+												"Assets/Models/Flora/mossrock_a5_lod0m.glb"
+											],
+											"range": 110
+										},
+										{
+											"source": [
+												"Assets/Models/Flora/mossrock_a5_lod1.glb"
+											],
+											"range": 260
+										},
+										{
+											"source": [
+												"Assets/Models/Flora/mossrock_a5_lod2.glb"
+											],
+											"range": 800,
+											"merge": 4
+										}
+									],
+									"collide": {
+										"radius": 1.22,
+										"base": -0.41,
+										"height": 1.09
 									},
 									"align": 1
 								}
