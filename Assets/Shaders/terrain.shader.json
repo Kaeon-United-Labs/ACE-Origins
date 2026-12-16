@@ -1,0 +1,111 @@
+{
+	"role": "ace.terrain",
+	"version": 1,
+	"kind": "surface",
+	"interface": {
+		"uniforms": {
+			"camPos": {
+				"type": "vec3"
+			},
+			"sunDir": {
+				"type": "vec3"
+			},
+			"sunColor": {
+				"type": "vec3"
+			},
+			"skyColor": {
+				"type": "vec3"
+			},
+			"groundColor": {
+				"type": "vec3"
+			},
+			"fogColor": {
+				"type": "vec3"
+			},
+			"fogDensity": {
+				"type": "float"
+			},
+			"exposure": {
+				"type": "float"
+			},
+			"grassTint": {
+				"type": "vec3"
+			},
+			"rect": {
+				"type": "vec4"
+			},
+			"tiles": {
+				"type": "vec4"
+			},
+			"fade": {
+				"type": "vec2"
+			},
+			"world": {
+				"type": "mat4"
+			},
+			"viewProjection": {
+				"type": "mat4"
+			}
+		},
+		"samplers": {
+			"splat": {
+				"type": "sampler2D",
+				"wrap": "clamp"
+			},
+			"forestMap": {
+				"type": "sampler2D",
+				"wrap": "clamp"
+			},
+			"grassD": {
+				"type": "sampler2D"
+			},
+			"grassN": {
+				"type": "sampler2D"
+			},
+			"dirtD": {
+				"type": "sampler2D"
+			},
+			"dirtN": {
+				"type": "sampler2D"
+			},
+			"rockD": {
+				"type": "sampler2D"
+			},
+			"rockN": {
+				"type": "sampler2D"
+			},
+			"sandD": {
+				"type": "sampler2D"
+			},
+			"sandN": {
+				"type": "sampler2D"
+			},
+			"snowD": {
+				"type": "sampler2D"
+			},
+			"snowN": {
+				"type": "sampler2D"
+			}
+		},
+		"attributes": [
+			"position",
+			"normal"
+		]
+	},
+	"variants": [
+		{
+			"backend": "webgl",
+			"language": "glsl",
+			"vertex": "terrain.webgl.vert",
+			"fragment": "terrain.webgl.frag"
+		},
+		{
+			"backend": "godot",
+			"language": "gdshader",
+			"shader": "terrain.godot.gdshader"
+		}
+	],
+	"fallback": {
+		"builtin": true
+	}
+}

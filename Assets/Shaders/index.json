@@ -1,0 +1,17 @@
+{
+	"shaders": [
+		"terrain.shader.json",
+		"water.shader.json",
+		"puff.shader.json",
+		"grade.shader.json",
+		"starfield.shader.json",
+		"star.shader.json",
+		"glow.shader.json",
+		"surface.shader.json",
+		"ocean.shader.json",
+		"atmosphere.shader.json",
+		"planetclouds.shader.json",
+		"gas.shader.json",
+		"rings.shader.json"
+	]
+}

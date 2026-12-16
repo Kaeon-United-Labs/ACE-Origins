@@ -1,0 +1,68 @@
+{
+	"role": "ace.planetclouds",
+	"version": 1,
+	"kind": "surface",
+	"interface": {
+		"uniforms": {
+			"camPos": {
+				"type": "vec3"
+			},
+			"planetCenter": {
+				"type": "vec3"
+			},
+			"cloudRadius": {
+				"type": "float"
+			},
+			"spin": {
+				"type": "mat3"
+			},
+			"coverage": {
+				"type": "float"
+			},
+			"freq": {
+				"type": "float"
+			},
+			"time": {
+				"type": "float"
+			},
+			"seed": {
+				"type": "float"
+			},
+			"sunPos": {
+				"type": "vec3"
+			},
+			"sunCol": {
+				"type": "vec3"
+			},
+			"nSuns": {
+				"type": "int"
+			},
+			"world": {
+				"type": "mat4"
+			},
+			"viewProjection": {
+				"type": "mat4"
+			}
+		},
+		"samplers": {},
+		"attributes": [
+			"position"
+		]
+	},
+	"variants": [
+		{
+			"backend": "webgl",
+			"language": "glsl",
+			"vertex": "planetclouds.webgl.vert",
+			"fragment": "planetclouds.webgl.frag"
+		},
+		{
+			"backend": "godot",
+			"language": "gdshader",
+			"shader": "planetclouds.godot.gdshader"
+		}
+	],
+	"fallback": {
+		"builtin": true
+	}
+}

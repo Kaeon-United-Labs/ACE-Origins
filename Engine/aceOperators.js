@@ -318,6 +318,69 @@
 			return;
 		}
 
+		/* a live stream, not a file: heard as it arrives (from the speaker's place, if the sound is spatial) */
+		if(sources[0].startsWith("stream:") && hasDOM) {
+
+			object.started = true;
+			object.live = { element: null, nodes: null };
+			ace.setState(context, instance.record, { loaded: false, playing: false, source: sources[0], error: null });
+
+			object.unwatch = ace.streams.watch(sources[0], stream => {
+
+				let live = object.live;
+
+				if(live.nodes != null) {
+
+					try { live.nodes.source.disconnect(); live.nodes.panner.disconnect(); } catch(error) { }
+
+					live.nodes = null;
+				}
+
+				if(live.element != null) {
+
+					live.element.pause();
+					live.element.srcObject = null;
+					live.element = null;
+				}
+
+				if(stream == null || stream.getAudioTracks().length === 0 || object.disposed) {
+
+					ace.setState(context, instance.record, { loaded: false, playing: false });
+					return;
+				}
+
+				/* (an audio element holds the stream open in browsers that will not pull from one that has none; it is silent when the sound goes by the panner) */
+				let element = root.document.createElement("audio");
+
+				element.srcObject = stream;
+				element.autoplay = true;
+				element.volume = data.spatial === true ? 0 : Math.min(1, Math.max(0, data.volume != null ? data.volume : 1));
+				element.play().catch(() => { });
+				live.element = element;
+
+				let engine = audioEngine(), audio = engine != null ? engine.audioContext : null;
+
+				if(data.spatial === true && audio != null) {
+
+					let panner = audio.createPanner(), gain = audio.createGain(), source = audio.createMediaStreamSource(stream);
+
+					panner.panningModel = "HRTF";
+					panner.distanceModel = "inverse";
+					panner.refDistance = Array.isArray(data.distance) ? data.distance[0] : 1;
+					panner.maxDistance = Array.isArray(data.distance) ? data.distance[1] : 100;
+					gain.gain.value = data.volume != null ? data.volume : 1;
+					source.connect(panner);
+					panner.connect(gain);
+					gain.connect(audio.destination);
+					live.nodes = { source, panner, gain, audio };
+				}
+
+				ace.setState(context, instance.record, { loaded: true, playing: true });
+			});
+
+			return;
+		}
+
 		object.started = true;
 
 		ace.setState(context, instance.record, {
@@ -389,6 +452,10 @@
 
 				if(data.spatial === true)
 					object.sound.attachToMesh(nodeFor(context, instance.entity));
+
+				/* a directional source: heard fully within the inner angle, at `gain` beyond the outer (degrees) */
+				if(data.spatial === true && Array.isArray(data.cone) && object.sound.setDirectionalCone != null)
+					object.sound.setDirectionalCone(data.cone[0], data.cone[1], data.cone[2]);
 
 			}).catch(() => attempt(index + 1));
 		};
@@ -1154,10 +1221,14 @@
 			if(BABYLON.Effect.ShadersStore.aceGradePixelShader == null)
 				BABYLON.Effect.ShadersStore.aceGradePixelShader = GRADE_FRAGMENT;
 
+			let gradeName = ace.shaders.use("ace.grade", { fragment: "aceGrade" }, true).fragment;
+
 			grade = new BABYLON.PostProcess(
-				"aceGrade", "aceGrade",
+				"aceGrade", gradeName,
 				["g1", "g2", "shadowTint", "highlightTint", "texel"], null, 1.0, camera
 			);
+
+			ace.shaders.guard(grade, "ace.grade", true);
 
 			grade.onApply = effect => {
 
@@ -1388,6 +1459,286 @@
 
 		return best;
 	};
+
+	/*
+
+		Live streams (ACE Liberty 2.3.33): what a `socket` receives is not in the document but a thing that can be
+		named, `stream:<path>#<name>`, and wherever a sound or a picture takes a location this may be one. The socket
+		puts the MediaStream here under that name (and, for a stream from a peer, under the same with `@<peer>` after
+		the name, and under the name alone for the latest); a sound or a texture that names one watches for it, and is given it
+		when it comes and whenever it is replaced, or taken away (null).
+
+	*/
+	if(ace.streams == null) {
+
+		const streams = { map: { }, watchers: { } };
+
+		ace.streams = {
+
+			get: location => streams.map[location] || null,
+
+			set: (location, stream) => {
+
+				if(stream == null)
+					delete streams.map[location];
+				else
+					streams.map[location] = stream;
+
+				(streams.watchers[location] || []).slice().forEach(watcher => watcher(stream || null));
+			},
+
+			watch: (location, watcher) => {
+
+				(streams.watchers[location] = streams.watchers[location] || []).push(watcher);
+
+				if(streams.map[location] != null)
+					watcher(streams.map[location]);
+
+				return () => { streams.watchers[location] = (streams.watchers[location] || []).filter(candidate => candidate !== watcher); };
+			}
+		};
+	}
+
+	/*
+
+		Shaders that the game brings (ACE Liberty 2.8). Each surface or post shader of the engine has a role (`ace.terrain`),
+		and a game may have, in `Assets/Shaders/`, a manifest of the role with a variant of it for this graphics interface;
+		the variant is then what draws, and the shader that is in this file is what draws when there is none, or it does not
+		compile. The folder is read, with a request that waits, when the first shader is asked for (before the cover can
+		have gone, and so before anything is shown) and a role is chosen once. `ace.shaders.use(role, names, post)` is given
+		the names that the engine's own shader is under in Babylon's store (`{ vertex: "aceTerrain", fragment: "aceTerrain" }`,
+		or `{ fragment: "aceGrade" }` for a post) and gives back the names that the material is to be made with, and
+		`ace.shaders.guard` makes the material go back to the engine's own if the hardware's compiler refuses the variant.
+
+	*/
+	if(ace.shaders == null) {
+
+		const BACKENDS = [["webgl", "glsl"]];
+		const KNOWN = 1;
+		const manifests = { };
+		const reports = { };
+		const stages = { vertex: "VertexShader", fragment: "FragmentShader" };
+		let loaded = false;
+
+		const read = location => {
+
+			if(typeof XMLHttpRequest === "undefined")
+				return null;
+
+			try {
+
+				let request = new XMLHttpRequest();
+
+				request.open("GET", location, false);
+				request.send(null);
+
+				return request.status === 200 || (request.status === 0 && request.responseText) ? request.responseText : null;
+
+			} catch(error) {
+
+				return null;
+			}
+		};
+
+		const readJSON = location => {
+
+			let text = read(location);
+
+			try { return text != null ? JSON.parse(text) : null; } catch(error) { return null; }
+		};
+
+		const shaders = ace.shaders = {
+
+			folder: "Assets/Shaders/",
+			backends: BACKENDS,
+			reports,
+
+			/* the manifests, read the first time that they are wanted */
+			load: () => {
+
+				if(loaded)
+					return;
+
+				loaded = true;
+
+				let folder = shaders.folder;
+
+				if(typeof folder !== "string" || folder === "")
+					return;
+
+				let index = readJSON(folder + "index.json");
+
+				if(index == null || !Array.isArray(index.shaders))
+					return;
+
+				index.shaders.forEach(file => {
+
+					let manifest = typeof file === "string" ? readJSON(folder + file) : null;
+
+					if(manifest != null && typeof manifest.role === "string") {
+
+						manifest.__folder = folder + (file.lastIndexOf("/") >= 0 ? file.slice(0, file.lastIndexOf("/") + 1) : "");
+						manifests[manifest.role] = manifest;
+					}
+				});
+			},
+
+			use: (role, names, post) => {
+
+				if(reports[role] != null)
+					return reports[role].names;
+
+				let store = BABYLON.Effect.ShadersStore;
+				let own = { vertex: names.vertex, fragment: names.fragment };
+				let report = reports[role] = { role, level: "builtin", names: own, own, post: post === true };
+				let wanted = post === true ? ["fragment"] : ["vertex", "fragment"];
+				let fault = null;
+				let manifest;
+
+				shaders.load();
+				manifest = manifests[role];
+
+				if(manifest == null)
+					return own;
+
+				if(manifest.version !== KNOWN) {
+
+					report.error = "the interface version " + manifest.version + " of " + role + " is not known";
+					return own;
+				}
+
+				for(const [backend, language] of shaders.backends) {
+
+					for(const variant of Array.isArray(manifest.variants) ? manifest.variants : []) {
+
+						if(variant == null || variant.backend !== backend || variant.language !== language)
+							continue;
+
+						let sources = { };
+						let missing = null;
+
+						wanted.forEach(stage => {
+
+							if(typeof variant[stage] !== "string") { missing = missing || stage + " is not named"; return; }
+
+							let text = read(manifest.__folder + variant[stage]);
+
+							if(text == null) missing = missing || manifest.__folder + variant[stage] + " was not found";
+							else sources[stage] = text;
+						});
+
+						if(missing != null) {
+
+							fault = fault || missing;
+							continue;
+						}
+
+						let given = { };
+
+						wanted.forEach(stage => {
+
+							let name = names[stage] + "~" + role;
+
+							store[name + (post === true ? "PixelShader" : stages[stage])] = sources[stage];
+							given[stage] = name;
+						});
+
+						if(post !== true && given.vertex == null)
+							given.vertex = names.vertex;
+
+						report.names = given;
+						report.level = "variant";
+						report.backend = backend;
+						report.language = language;
+						report.file = manifest.__folder + variant[wanted[wanted.length - 1]];
+
+						if(fault != null)
+							report.error = fault;
+
+						return given;
+					}
+				}
+
+				if(fault != null)
+					report.error = fault;
+
+				return own;
+			},
+
+			/* What a component says of its shader, in its state. */
+			state: role => {
+
+				let report = reports[role];
+
+				if(report == null)
+					return null;
+
+				let result = { role, level: report.level };
+
+				["backend", "language", "file", "error"].forEach(key => { if(report[key] != null) result[key] = report[key]; });
+
+				return result;
+			},
+
+			/*
+				Back to the engine's own shader when the variant's does not compile. The engine says so for any effect that
+				fails (a material that was cloned has no `onError` of its own, and an effect is shared by the materials that
+				name the same shader), so it is that which is listened to, and every material made with the variant is moved.
+			*/
+			guard: (material, role, post) => {
+
+				let report = reports[role];
+
+				if(report == null || report.level !== "variant" || material == null || report.watching === true)
+					return;
+
+				let scene = typeof material.getScene === "function" ? material.getScene() : null;
+				let engine = typeof material.getEngine === "function" ? material.getEngine() : (scene != null ? scene.getEngine() : null);
+
+				if(engine == null || engine.onEffectErrorObservable == null)
+					return;
+
+				report.watching = true;
+
+				engine.onEffectErrorObservable.add(failure => {
+
+					if(report.level !== "variant" || failure == null || failure.effect == null)
+						return;
+
+					let name = failure.effect.name;
+					let mine = typeof name === "string" ? name === report.names.fragment : name != null && name.fragment === report.names.fragment && (post === true || name.vertex === report.names.vertex);
+
+					if(!mine)
+						return;
+
+					let swap = report.own;
+					let given = report.names;
+
+					report.level = "builtin";
+					report.error = String(failure.errors).replace(/\s+/g, " ").slice(0, 300);
+					report.names = swap;
+
+					const same = path => path != null && (typeof path === "string" ? path === given.fragment : path.fragment === given.fragment && path.vertex === given.vertex);
+
+					if(post === true) {
+
+						try { material.updateEffect(null, null, null, null, null, null, undefined, swap.fragment); } catch(error) { }
+
+						return;
+					}
+
+					scene.materials.forEach(candidate => {
+
+						if(same(candidate._shaderPath)) {
+
+							candidate._shaderPath = post === true ? swap.fragment : { vertex: swap.vertex, fragment: swap.fragment };
+							candidate.markAsDirty(BABYLON.Material.AllDirtyFlag);
+						}
+					});
+				});
+			}
+		};
+	}
 
 	/* Babylon exposes the audio engine statically, on different classes by version. */
 	const audioEngine = () =>
@@ -2531,6 +2882,10 @@
 
 				let configure = texture => {
 
+					/* samples that are not colours (a height, a normal, a mask) are read as they are, not as sRGB */
+					if(data.srgb === false)
+						texture.gammaSpace = false;
+
 					if(data.cube === true) {
 
 						texture.coordinatesMode =
@@ -2801,8 +3156,32 @@
 
 						if(object.owned[slot] == null) {
 
+							/* A live picture (a stream that a socket receives, ACE Liberty 2.3.33): a video element that is given the stream when it comes. */
+							if(value.startsWith("stream:") && hasDOM) {
+
+								let element = root.document.createElement("video");
+
+								element.muted = true;
+								element.playsInline = true;
+								element.autoplay = true;
+
+								object.owned[slot] = new BABYLON.VideoTexture(
+									instance.path.join(".") + "." + slot, element, context.meta.scene,
+									false, false, BABYLON.Texture.BILINEAR_SAMPLINGMODE,
+									{ autoPlay: true, loop: false, muted: true, autoUpdateTexture: true }
+								);
+
+								object.watches = object.watches || [];
+								object.watches.push(ace.streams.watch(value, stream => {
+
+									element.srcObject = stream;
+
+									if(stream != null)
+										element.play().catch(() => { });
+								}));
+
 							/* A moving picture is a video file, played over and over without sound. */
-							if(/\.(webm|mp4|ogv|m4v)(\?.*)?$/i.test(value)) {
+							} else if(/\.(webm|mp4|ogv|m4v)(\?.*)?$/i.test(value)) {
 
 								object.owned[slot] = new BABYLON.VideoTexture(
 									instance.path.join(".") + "." + slot, [value], context.meta.scene,
@@ -2923,6 +3302,8 @@
 			},
 
 			onDestroy: (context, instance) => {
+
+				(instance.object.watches || []).forEach(unwatch => unwatch());
 
 				Object.values(
 					instance.object.owned != null ? instance.object.owned : { }
@@ -4533,6 +4914,44 @@
 
 			onUpdate: (context, instance) => {
 
+				let live = instance.object.live;
+
+				if(live != null) {
+
+					let data = instance.data;
+
+					if(live.element != null && data.spatial !== true)
+						live.element.volume = Math.min(1, Math.max(0, data.volume != null ? data.volume : 1));
+
+					if(live.nodes != null) {
+
+						let at = nodeFor(context, instance.entity).getAbsolutePosition(), camera = context.meta.scene.activeCamera, audio = live.nodes.audio;
+
+						live.nodes.panner.positionX.value = at.x;
+						live.nodes.panner.positionY.value = at.y;
+						live.nodes.panner.positionZ.value = at.z;
+						live.nodes.gain.gain.value = data.volume != null ? data.volume : 1;
+
+						if(camera != null && audio.listener.positionX != null) {
+
+							let place = camera.globalPosition || camera.position, ahead = camera.getForwardRay != null ? camera.getForwardRay(1).direction : null;
+
+							audio.listener.positionX.value = place.x;
+							audio.listener.positionY.value = place.y;
+							audio.listener.positionZ.value = place.z;
+
+							if(ahead != null) {
+
+								audio.listener.forwardX.value = ahead.x;
+								audio.listener.forwardY.value = ahead.y;
+								audio.listener.forwardZ.value = ahead.z;
+							}
+						}
+					}
+
+					return;
+				}
+
 				/* An engine that arrives late is still an engine. */
 				if(!instance.object.started) {
 
@@ -4557,6 +4976,18 @@
 			onDestroy: (context, instance) => {
 
 				instance.object.disposed = true;
+
+				if(instance.object.unwatch != null)
+					instance.object.unwatch();
+
+				if(instance.object.live != null) {
+
+					if(instance.object.live.element != null)
+						instance.object.live.element.pause();
+
+					if(instance.object.live.nodes != null)
+						try { instance.object.live.nodes.source.disconnect(); instance.object.live.nodes.panner.disconnect(); } catch(error) { }
+				}
 
 				if(instance.object.sound != null) {
 

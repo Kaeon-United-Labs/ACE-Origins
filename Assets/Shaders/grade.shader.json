@@ -1,0 +1,45 @@
+{
+	"role": "ace.grade",
+	"version": 1,
+	"kind": "post",
+	"interface": {
+		"uniforms": {
+			"g1": {
+				"type": "vec3"
+			},
+			"g2": {
+				"type": "vec3"
+			},
+			"shadowTint": {
+				"type": "vec3"
+			},
+			"highlightTint": {
+				"type": "vec3"
+			},
+			"texel": {
+				"type": "vec2"
+			}
+		},
+		"samplers": {
+			"textureSampler": {
+				"type": "sampler2D"
+			}
+		},
+		"attributes": []
+	},
+	"variants": [
+		{
+			"backend": "webgl",
+			"language": "glsl",
+			"fragment": "grade.webgl.frag"
+		},
+		{
+			"backend": "godot",
+			"language": "gdshader",
+			"shader": "grade.godot.gdshader"
+		}
+	],
+	"fallback": {
+		"builtin": true
+	}
+}

@@ -1,0 +1,162 @@
+{
+	"role": "ace.water",
+	"version": 1,
+	"kind": "surface",
+	"interface": {
+		"uniforms": {
+			"camPos": {
+				"type": "vec3"
+			},
+			"sunDir": {
+				"type": "vec3"
+			},
+			"sunColor": {
+				"type": "vec3"
+			},
+			"fogColor": {
+				"type": "vec3"
+			},
+			"fogDensity": {
+				"type": "float"
+			},
+			"time": {
+				"type": "float"
+			},
+			"level": {
+				"type": "float"
+			},
+			"shallowColor": {
+				"type": "vec3"
+			},
+			"deepColor": {
+				"type": "vec3"
+			},
+			"underColor": {
+				"type": "vec3"
+			},
+			"rect": {
+				"type": "vec4"
+			},
+			"hinfo": {
+				"type": "vec4"
+			},
+			"rect2": {
+				"type": "vec4"
+			},
+			"hinfo2": {
+				"type": "vec4"
+			},
+			"fadeA": {
+				"type": "vec2"
+			},
+			"fadeB": {
+				"type": "vec2"
+			},
+			"under": {
+				"type": "float"
+			},
+			"rect3": {
+				"type": "vec4"
+			},
+			"hinfo3": {
+				"type": "vec4"
+			},
+			"fade3": {
+				"type": "vec2"
+			},
+			"rect4": {
+				"type": "vec4"
+			},
+			"hinfo4": {
+				"type": "vec4"
+			},
+			"fade4": {
+				"type": "vec2"
+			},
+			"rect5": {
+				"type": "vec4"
+			},
+			"hinfo5": {
+				"type": "vec4"
+			},
+			"fade5": {
+				"type": "vec2"
+			},
+			"rect6": {
+				"type": "vec4"
+			},
+			"hinfo6": {
+				"type": "vec4"
+			},
+			"fade6": {
+				"type": "vec2"
+			},
+			"world": {
+				"type": "mat4"
+			},
+			"viewProjection": {
+				"type": "mat4"
+			}
+		},
+		"samplers": {
+			"heightMap": {
+				"type": "sampler2D",
+				"filter": "nearest",
+				"wrap": "clamp"
+			},
+			"heightMap2": {
+				"type": "sampler2D",
+				"filter": "nearest",
+				"wrap": "clamp"
+			},
+			"normA": {
+				"type": "sampler2D"
+			},
+			"normB": {
+				"type": "sampler2D"
+			},
+			"sky": {
+				"type": "samplerCube"
+			},
+			"heightMap3": {
+				"type": "sampler2D",
+				"filter": "nearest",
+				"wrap": "clamp"
+			},
+			"heightMap4": {
+				"type": "sampler2D",
+				"filter": "nearest",
+				"wrap": "clamp"
+			},
+			"heightMap5": {
+				"type": "sampler2D",
+				"filter": "nearest",
+				"wrap": "clamp"
+			},
+			"heightMap6": {
+				"type": "sampler2D",
+				"filter": "nearest",
+				"wrap": "clamp"
+			}
+		},
+		"attributes": [
+			"position"
+		]
+	},
+	"variants": [
+		{
+			"backend": "webgl",
+			"language": "glsl",
+			"vertex": "water.webgl.vert",
+			"fragment": "water.webgl.frag"
+		},
+		{
+			"backend": "godot",
+			"language": "gdshader",
+			"shader": "water.godot.gdshader"
+		}
+	],
+	"fallback": {
+		"builtin": true
+	}
+}

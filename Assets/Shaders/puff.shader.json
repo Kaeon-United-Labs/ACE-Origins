@@ -1,0 +1,91 @@
+{
+	"role": "ace.puff",
+	"version": 1,
+	"kind": "surface",
+	"interface": {
+		"uniforms": {
+			"camPos": {
+				"type": "vec3"
+			},
+			"sunView": {
+				"type": "vec3"
+			},
+			"sunColor": {
+				"type": "vec3"
+			},
+			"fogColor": {
+				"type": "vec3"
+			},
+			"fogDensity": {
+				"type": "float"
+			},
+			"time": {
+				"type": "float"
+			},
+			"opacity": {
+				"type": "float"
+			},
+			"litColor": {
+				"type": "vec3"
+			},
+			"shadeColor": {
+				"type": "vec3"
+			},
+			"viewProjection": {
+				"type": "mat4"
+			},
+			"camRight": {
+				"type": "vec3"
+			},
+			"camUp": {
+				"type": "vec3"
+			},
+			"drift": {
+				"type": "vec3"
+			},
+			"spin": {
+				"type": "float"
+			},
+			"spinAt": {
+				"type": "vec2"
+			},
+			"clearAt": {
+				"type": "vec4"
+			},
+			"base": {
+				"type": "float"
+			},
+			"tall": {
+				"type": "float"
+			}
+		},
+		"samplers": {
+			"cloudMap": {
+				"type": "sampler2D"
+			}
+		},
+		"attributes": [
+			"position",
+			"world0",
+			"world1",
+			"world2",
+			"world3"
+		]
+	},
+	"variants": [
+		{
+			"backend": "webgl",
+			"language": "glsl",
+			"vertex": "puff.webgl.vert",
+			"fragment": "puff.webgl.frag"
+		},
+		{
+			"backend": "godot",
+			"language": "gdshader",
+			"shader": "puff.godot.gdshader"
+		}
+	],
+	"fallback": {
+		"builtin": true
+	}
+}

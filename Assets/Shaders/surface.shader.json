@@ -1,0 +1,81 @@
+{
+	"role": "ace.surface",
+	"version": 1,
+	"kind": "surface",
+	"interface": {
+		"uniforms": {
+			"camPos": {
+				"type": "vec3"
+			},
+			"planetCenter": {
+				"type": "vec3"
+			},
+			"axis": {
+				"type": "vec3"
+			},
+			"seaLevel": {
+				"type": "float"
+			},
+			"warmth": {
+				"type": "float"
+			},
+			"barren": {
+				"type": "float"
+			},
+			"tileNear": {
+				"type": "float"
+			},
+			"skyColor": {
+				"type": "vec3"
+			},
+			"tint": {
+				"type": "vec3"
+			},
+			"sunPos": {
+				"type": "vec3"
+			},
+			"sunCol": {
+				"type": "vec3"
+			},
+			"nSuns": {
+				"type": "int"
+			},
+			"world": {
+				"type": "mat4"
+			},
+			"viewProjection": {
+				"type": "mat4"
+			}
+		},
+		"samplers": {
+			"grassT": {
+				"type": "sampler2D"
+			},
+			"rockT": {
+				"type": "sampler2D"
+			},
+			"sandT": {
+				"type": "sampler2D"
+			},
+			"iceT": {
+				"type": "sampler2D"
+			}
+		},
+		"attributes": [
+			"position",
+			"normal",
+			"uv"
+		]
+	},
+	"variants": [
+		{
+			"backend": "webgl",
+			"language": "glsl",
+			"vertex": "surface.webgl.vert",
+			"fragment": "surface.webgl.frag"
+		}
+	],
+	"fallback": {
+		"builtin": true
+	}
+}

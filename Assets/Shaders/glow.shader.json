@@ -1,0 +1,37 @@
+{
+	"role": "ace.glow",
+	"version": 1,
+	"kind": "surface",
+	"interface": {
+		"uniforms": {
+			"starColor": {
+				"type": "vec3"
+			},
+			"strength": {
+				"type": "float"
+			},
+			"world": {
+				"type": "mat4"
+			},
+			"viewProjection": {
+				"type": "mat4"
+			}
+		},
+		"samplers": {},
+		"attributes": [
+			"position",
+			"uv"
+		]
+	},
+	"variants": [
+		{
+			"backend": "webgl",
+			"language": "glsl",
+			"vertex": "glow.webgl.vert",
+			"fragment": "glow.webgl.frag"
+		}
+	],
+	"fallback": {
+		"builtin": true
+	}
+}

@@ -1,0 +1,67 @@
+{
+	"role": "ace.rings",
+	"version": 1,
+	"kind": "surface",
+	"interface": {
+		"uniforms": {
+			"planetCenter": {
+				"type": "vec3"
+			},
+			"planetRadius": {
+				"type": "float"
+			},
+			"innerRadius": {
+				"type": "float"
+			},
+			"outerRadius": {
+				"type": "float"
+			},
+			"iceAlbedo": {
+				"type": "vec3"
+			},
+			"dustAlbedo": {
+				"type": "vec3"
+			},
+			"seed": {
+				"type": "float"
+			},
+			"frequency": {
+				"type": "float"
+			},
+			"axis": {
+				"type": "vec3"
+			},
+			"sunPos": {
+				"type": "vec3"
+			},
+			"sunCol": {
+				"type": "vec3"
+			},
+			"nSuns": {
+				"type": "int"
+			},
+			"world": {
+				"type": "mat4"
+			},
+			"viewProjection": {
+				"type": "mat4"
+			}
+		},
+		"samplers": {},
+		"attributes": [
+			"position",
+			"uv"
+		]
+	},
+	"variants": [
+		{
+			"backend": "webgl",
+			"language": "glsl",
+			"vertex": "rings.webgl.vert",
+			"fragment": "rings.webgl.frag"
+		}
+	],
+	"fallback": {
+		"builtin": true
+	}
+}

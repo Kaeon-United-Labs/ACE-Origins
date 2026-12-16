@@ -1,0 +1,39 @@
+{
+	"role": "ace.starfield",
+	"version": 1,
+	"kind": "surface",
+	"interface": {
+		"uniforms": {
+			"seed": {
+				"type": "float"
+			},
+			"density": {
+				"type": "float"
+			},
+			"band": {
+				"type": "float"
+			},
+			"bandAxis": {
+				"type": "vec3"
+			},
+			"worldViewProjection": {
+				"type": "mat4"
+			}
+		},
+		"samplers": {},
+		"attributes": [
+			"position"
+		]
+	},
+	"variants": [
+		{
+			"backend": "webgl",
+			"language": "glsl",
+			"vertex": "starfield.webgl.vert",
+			"fragment": "starfield.webgl.frag"
+		}
+	],
+	"fallback": {
+		"builtin": true
+	}
+}

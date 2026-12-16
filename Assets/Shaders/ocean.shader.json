@@ -1,0 +1,63 @@
+{
+	"role": "ace.ocean",
+	"version": 1,
+	"kind": "surface",
+	"interface": {
+		"uniforms": {
+			"camPos": {
+				"type": "vec3"
+			},
+			"planetCenter": {
+				"type": "vec3"
+			},
+			"time": {
+				"type": "float"
+			},
+			"shallowColor": {
+				"type": "vec3"
+			},
+			"deepColor": {
+				"type": "vec3"
+			},
+			"skyColor": {
+				"type": "vec3"
+			},
+			"sunPos": {
+				"type": "vec3"
+			},
+			"sunCol": {
+				"type": "vec3"
+			},
+			"nSuns": {
+				"type": "int"
+			},
+			"world": {
+				"type": "mat4"
+			},
+			"viewProjection": {
+				"type": "mat4"
+			}
+		},
+		"samplers": {
+			"waves": {
+				"type": "sampler2D"
+			}
+		},
+		"attributes": [
+			"position",
+			"normal",
+			"uv"
+		]
+	},
+	"variants": [
+		{
+			"backend": "webgl",
+			"language": "glsl",
+			"vertex": "ocean.webgl.vert",
+			"fragment": "ocean.webgl.frag"
+		}
+	],
+	"fallback": {
+		"builtin": true
+	}
+}

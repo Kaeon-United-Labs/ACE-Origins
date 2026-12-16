@@ -1,0 +1,68 @@
+{
+	"role": "ace.gas",
+	"version": 1,
+	"kind": "surface",
+	"interface": {
+		"uniforms": {
+			"camPos": {
+				"type": "vec3"
+			},
+			"planetCenter": {
+				"type": "vec3"
+			},
+			"colour1": {
+				"type": "vec3"
+			},
+			"colour2": {
+				"type": "vec3"
+			},
+			"colour3": {
+				"type": "vec3"
+			},
+			"sharpness": {
+				"type": "float"
+			},
+			"time": {
+				"type": "float"
+			},
+			"seed": {
+				"type": "float"
+			},
+			"sunPos": {
+				"type": "vec3"
+			},
+			"sunCol": {
+				"type": "vec3"
+			},
+			"nSuns": {
+				"type": "int"
+			},
+			"world": {
+				"type": "mat4"
+			},
+			"viewProjection": {
+				"type": "mat4"
+			}
+		},
+		"samplers": {},
+		"attributes": [
+			"position"
+		]
+	},
+	"variants": [
+		{
+			"backend": "webgl",
+			"language": "glsl",
+			"vertex": "gas.webgl.vert",
+			"fragment": "gas.webgl.frag"
+		},
+		{
+			"backend": "godot",
+			"language": "gdshader",
+			"shader": "gas.godot.gdshader"
+		}
+	],
+	"fallback": {
+		"builtin": true
+	}
+}

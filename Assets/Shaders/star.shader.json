@@ -1,0 +1,50 @@
+{
+	"role": "ace.star",
+	"version": 1,
+	"kind": "surface",
+	"interface": {
+		"uniforms": {
+			"camPos": {
+				"type": "vec3"
+			},
+			"starColor": {
+				"type": "vec3"
+			},
+			"time": {
+				"type": "float"
+			},
+			"seed": {
+				"type": "float"
+			},
+			"power": {
+				"type": "float"
+			},
+			"world": {
+				"type": "mat4"
+			},
+			"viewProjection": {
+				"type": "mat4"
+			}
+		},
+		"samplers": {},
+		"attributes": [
+			"position"
+		]
+	},
+	"variants": [
+		{
+			"backend": "webgl",
+			"language": "glsl",
+			"vertex": "star.webgl.vert",
+			"fragment": "star.webgl.frag"
+		},
+		{
+			"backend": "godot",
+			"language": "gdshader",
+			"shader": "star.godot.gdshader"
+		}
+	],
+	"fallback": {
+		"builtin": true
+	}
+}
