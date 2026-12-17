@@ -23,7 +23,7 @@
 			"utilities": {
 				"ground": {
 					"source": [
-						"Assets/Terrain/gale_height.png"
+						"assets/resources/terrain/gale_height.png"
 					],
 					"properties": {
 						"tags": [
@@ -76,8 +76,8 @@
 								8000
 							],
 							"layers": {
-								"splat": "Assets/Terrain/gale_splat.png",
-								"forest": "Assets/Terrain/gale_forest.png"
+								"splat": "assets/resources/terrain/gale_splat.png",
+								"forest": "assets/resources/terrain/gale_forest.png"
 							}
 						}
 					}
@@ -114,24 +114,24 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/gale_fir.bin",
+									"table": "assets/resources/scatter/gale_fir.bin",
 									"chunk": 256,
 									"lods": [
 										{
 											"source": [
-												"Assets/Models/Trees/fir_lod0.glb"
+												"assets/resources/models/Trees/fir_lod0.glb"
 											],
 											"range": 170
 										},
 										{
 											"source": [
-												"Assets/Models/Trees/fir_lod1.glb"
+												"assets/resources/models/Trees/fir_lod1.glb"
 											],
 											"range": 800
 										},
 										{
 											"source": [
-												"Assets/Models/Trees/fir_lod2.glb"
+												"assets/resources/models/Trees/fir_lod2.glb"
 											],
 											"range": 3000,
 											"merge": 4
@@ -174,24 +174,24 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/gale_spruce.bin",
+									"table": "assets/resources/scatter/gale_spruce.bin",
 									"chunk": 256,
 									"lods": [
 										{
 											"source": [
-												"Assets/Models/Trees/spruce_lod0.glb"
+												"assets/resources/models/Trees/spruce_lod0.glb"
 											],
 											"range": 170
 										},
 										{
 											"source": [
-												"Assets/Models/Trees/spruce_lod1.glb"
+												"assets/resources/models/Trees/spruce_lod1.glb"
 											],
 											"range": 800
 										},
 										{
 											"source": [
-												"Assets/Models/Trees/spruce_lod2.glb"
+												"assets/resources/models/Trees/spruce_lod2.glb"
 											],
 											"range": 3000,
 											"merge": 4
@@ -234,18 +234,18 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/gale_boulder_c.bin",
+									"table": "assets/resources/scatter/gale_boulder_c.bin",
 									"chunk": 256,
 									"lods": [
 										{
 											"source": [
-												"Assets/Models/boulder_c_lod0.glb"
+												"assets/resources/models/boulder_c_lod0.glb"
 											],
 											"range": 500
 										},
 										{
 											"source": [
-												"Assets/Models/boulder_c_lod1.glb"
+												"assets/resources/models/boulder_c_lod1.glb"
 											],
 											"range": 2600,
 											"merge": 4
@@ -284,18 +284,18 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/gale_boulder_b.bin",
+									"table": "assets/resources/scatter/gale_boulder_b.bin",
 									"chunk": 256,
 									"lods": [
 										{
 											"source": [
-												"Assets/Models/boulder_b_lod0.glb"
+												"assets/resources/models/boulder_b_lod0.glb"
 											],
 											"range": 500
 										},
 										{
 											"source": [
-												"Assets/Models/boulder_b_lod1.glb"
+												"assets/resources/models/boulder_b_lod1.glb"
 											],
 											"range": 2600,
 											"merge": 4
@@ -331,12 +331,12 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/gale_fern.bin",
+									"table": "assets/resources/scatter/gale_fern.bin",
 									"chunk": 64,
 									"lods": [
 										{
 											"source": [
-												"Assets/Models/Flora/fern.glb"
+												"assets/resources/models/Flora/fern.glb"
 											],
 											"range": 90
 										}
@@ -370,24 +370,24 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/gale_mossrock0.bin",
+									"table": "assets/resources/scatter/gale_mossrock0.bin",
 									"chunk": 128,
 									"lods": [
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a0_lod0m.glb"
+												"assets/resources/models/Flora/mossrock_a0_lod0m.glb"
 											],
 											"range": 110
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a0_lod1.glb"
+												"assets/resources/models/Flora/mossrock_a0_lod1.glb"
 											],
 											"range": 260
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a0_lod2.glb"
+												"assets/resources/models/Flora/mossrock_a0_lod2.glb"
 											],
 											"range": 800,
 											"merge": 4
@@ -427,24 +427,24 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/gale_mossrock1.bin",
+									"table": "assets/resources/scatter/gale_mossrock1.bin",
 									"chunk": 128,
 									"lods": [
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a1_lod0m.glb"
+												"assets/resources/models/Flora/mossrock_a1_lod0m.glb"
 											],
 											"range": 110
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a1_lod1.glb"
+												"assets/resources/models/Flora/mossrock_a1_lod1.glb"
 											],
 											"range": 260
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a1_lod2.glb"
+												"assets/resources/models/Flora/mossrock_a1_lod2.glb"
 											],
 											"range": 800,
 											"merge": 4
@@ -484,24 +484,24 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/gale_mossrock2.bin",
+									"table": "assets/resources/scatter/gale_mossrock2.bin",
 									"chunk": 128,
 									"lods": [
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a2_lod0m.glb"
+												"assets/resources/models/Flora/mossrock_a2_lod0m.glb"
 											],
 											"range": 110
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a2_lod1.glb"
+												"assets/resources/models/Flora/mossrock_a2_lod1.glb"
 											],
 											"range": 260
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a2_lod2.glb"
+												"assets/resources/models/Flora/mossrock_a2_lod2.glb"
 											],
 											"range": 800,
 											"merge": 4
@@ -541,24 +541,24 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/gale_mossrock3.bin",
+									"table": "assets/resources/scatter/gale_mossrock3.bin",
 									"chunk": 128,
 									"lods": [
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a3_lod0m.glb"
+												"assets/resources/models/Flora/mossrock_a3_lod0m.glb"
 											],
 											"range": 110
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a3_lod1.glb"
+												"assets/resources/models/Flora/mossrock_a3_lod1.glb"
 											],
 											"range": 260
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a3_lod2.glb"
+												"assets/resources/models/Flora/mossrock_a3_lod2.glb"
 											],
 											"range": 800,
 											"merge": 4
@@ -598,24 +598,24 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/gale_mossrock4.bin",
+									"table": "assets/resources/scatter/gale_mossrock4.bin",
 									"chunk": 128,
 									"lods": [
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a4_lod0m.glb"
+												"assets/resources/models/Flora/mossrock_a4_lod0m.glb"
 											],
 											"range": 110
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a4_lod1.glb"
+												"assets/resources/models/Flora/mossrock_a4_lod1.glb"
 											],
 											"range": 260
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a4_lod2.glb"
+												"assets/resources/models/Flora/mossrock_a4_lod2.glb"
 											],
 											"range": 800,
 											"merge": 4
@@ -655,24 +655,24 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/gale_mossrock5.bin",
+									"table": "assets/resources/scatter/gale_mossrock5.bin",
 									"chunk": 128,
 									"lods": [
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a5_lod0m.glb"
+												"assets/resources/models/Flora/mossrock_a5_lod0m.glb"
 											],
 											"range": 110
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a5_lod1.glb"
+												"assets/resources/models/Flora/mossrock_a5_lod1.glb"
 											],
 											"range": 260
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a5_lod2.glb"
+												"assets/resources/models/Flora/mossrock_a5_lod2.glb"
 											],
 											"range": 800,
 											"merge": 4
@@ -709,12 +709,12 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/gale_shrub.bin",
+									"table": "assets/resources/scatter/gale_shrub.bin",
 									"chunk": 96,
 									"lods": [
 										{
 											"source": [
-												"Assets/Models/Flora/shrub2.glb"
+												"assets/resources/models/Flora/shrub2.glb"
 											],
 											"range": 130
 										}
@@ -745,18 +745,18 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/gale_bush.bin",
+									"table": "assets/resources/scatter/gale_bush.bin",
 									"chunk": 128,
 									"lods": [
 										{
 											"source": [
-												"Assets/Models/Flora/bush_lod0.glb"
+												"assets/resources/models/Flora/bush_lod0.glb"
 											],
 											"range": 90
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/bush_lod1.glb"
+												"assets/resources/models/Flora/bush_lod1.glb"
 											],
 											"range": 360
 										}
@@ -787,12 +787,12 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/gale_flower_c.bin",
+									"table": "assets/resources/scatter/gale_flower_c.bin",
 									"chunk": 64,
 									"lods": [
 										{
 											"source": [
-												"Assets/Models/Flora/flower_c.glb"
+												"assets/resources/models/Flora/flower_c.glb"
 											],
 											"range": 90
 										}
@@ -823,12 +823,12 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/gale_flower_a.bin",
+									"table": "assets/resources/scatter/gale_flower_a.bin",
 									"chunk": 64,
 									"lods": [
 										{
 											"source": [
-												"Assets/Models/Flora/flower_a.glb"
+												"assets/resources/models/Flora/flower_a.glb"
 											],
 											"range": 90
 										}
@@ -859,12 +859,12 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/gale_flower_b.bin",
+									"table": "assets/resources/scatter/gale_flower_b.bin",
 									"chunk": 64,
 									"lods": [
 										{
 											"source": [
-												"Assets/Models/Flora/flower_b.glb"
+												"assets/resources/models/Flora/flower_b.glb"
 											],
 											"range": 75
 										}
@@ -895,7 +895,7 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/gale_grass.bin",
+									"table": "assets/resources/scatter/gale_grass.bin",
 									"chunk": 64,
 									"sway": {
 										"amount": 0.12,
@@ -907,13 +907,13 @@
 									"lods": [
 										{
 											"source": [
-												"Assets/Models/Flora/grass_lod0.glb"
+												"assets/resources/models/Flora/grass_lod0.glb"
 											],
 											"range": 24
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/grass_lod1.glb"
+												"assets/resources/models/Flora/grass_lod1.glb"
 											],
 											"range": 72
 										}
@@ -956,7 +956,7 @@
 					"utilities": {
 						"mesh": {
 							"source": [
-								"Assets/Models/boulder_c_lod0.glb"
+								"assets/resources/models/boulder_c_lod0.glb"
 							],
 							"properties": {
 								"tags": [
@@ -998,7 +998,7 @@
 					"utilities": {
 						"mesh": {
 							"source": [
-								"Assets/Models/boulder_c_lod0.glb"
+								"assets/resources/models/boulder_c_lod0.glb"
 							],
 							"properties": {
 								"tags": [
@@ -1040,7 +1040,7 @@
 					"utilities": {
 						"mesh": {
 							"source": [
-								"Assets/Models/boulder_c_lod0.glb"
+								"assets/resources/models/boulder_c_lod0.glb"
 							],
 							"properties": {
 								"tags": [
@@ -1082,7 +1082,7 @@
 					"utilities": {
 						"mesh": {
 							"source": [
-								"Assets/Models/boulder_c_lod0.glb"
+								"assets/resources/models/boulder_c_lod0.glb"
 							],
 							"properties": {
 								"tags": [
@@ -1124,7 +1124,7 @@
 					"utilities": {
 						"mesh": {
 							"source": [
-								"Assets/Models/boulder_c_lod0.glb"
+								"assets/resources/models/boulder_c_lod0.glb"
 							],
 							"properties": {
 								"tags": [
@@ -1166,7 +1166,7 @@
 					"utilities": {
 						"mesh": {
 							"source": [
-								"Assets/Models/boulder_c_lod0.glb"
+								"assets/resources/models/boulder_c_lod0.glb"
 							],
 							"properties": {
 								"tags": [
@@ -1208,7 +1208,7 @@
 					"utilities": {
 						"mesh": {
 							"source": [
-								"Assets/Models/boulder_c_lod0.glb"
+								"assets/resources/models/boulder_c_lod0.glb"
 							],
 							"properties": {
 								"tags": [
@@ -1250,7 +1250,7 @@
 					"utilities": {
 						"mesh": {
 							"source": [
-								"Assets/Models/boulder_c_lod0.glb"
+								"assets/resources/models/boulder_c_lod0.glb"
 							],
 							"properties": {
 								"tags": [
@@ -1292,7 +1292,7 @@
 					"utilities": {
 						"mesh": {
 							"source": [
-								"Assets/Models/boulder_c_lod0.glb"
+								"assets/resources/models/boulder_c_lod0.glb"
 							],
 							"properties": {
 								"tags": [

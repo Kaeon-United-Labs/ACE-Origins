@@ -10,7 +10,7 @@
 				"meta": {
 					"data": {
 						"position": [
-							-14500,
+							14500,
 							0,
 							14500
 						]
@@ -23,7 +23,7 @@
 			"utilities": {
 				"ground": {
 					"source": [
-						"Assets/Terrain/fire_height.png"
+						"assets/resources/terrain/tide_height.png"
 					],
 					"properties": {
 						"tags": [
@@ -44,9 +44,9 @@
 							"tile": 5,
 							"rockTile": 8,
 							"grassTint": [
-								0.86,
-								0.64,
-								0.4
+								0.5,
+								0.92,
+								0.62
 							],
 							"blend": 340,
 							"lods": [
@@ -76,8 +76,8 @@
 								8000
 							],
 							"layers": {
-								"splat": "Assets/Terrain/fire_splat.png",
-								"forest": "Assets/Terrain/fire_forest.png"
+								"splat": "assets/resources/terrain/tide_splat.png",
+								"forest": "assets/resources/terrain/tide_forest.png"
 							}
 						}
 					}
@@ -91,7 +91,7 @@
 				}
 			},
 			"packages": {
-				"pine": {
+				"broad_j": {
 					"properties": {
 						"meta": {
 							"data": {
@@ -114,36 +114,42 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/fire_pine.bin",
+									"table": "assets/resources/scatter/tide_broad_j.bin",
 									"chunk": 256,
 									"lods": [
 										{
 											"source": [
-												"Assets/Models/Trees/pine_lod0.glb"
+												"assets/resources/models/Flora/jacaranda_lod0.glb"
 											],
-											"range": 170
+											"range": 120
 										},
 										{
 											"source": [
-												"Assets/Models/Trees/pine_lod1.glb"
+												"assets/resources/models/Flora/jacaranda_lod1.glb"
 											],
-											"range": 800
+											"range": 360
 										},
 										{
 											"source": [
-												"Assets/Models/Trees/pine_lod2.glb"
+												"assets/resources/models/Flora/jacaranda_lod2.glb"
 											],
-											"range": 3000,
+											"range": 900
+										},
+										{
+											"source": [
+												"assets/resources/models/Flora/jacaranda_lod3.glb"
+											],
+											"range": 2400,
 											"merge": 4
 										}
 									],
 									"collide": {
-										"radius": 0.5,
-										"height": 22,
+										"radius": 0.6,
+										"height": 13,
 										"crown": {
-											"radius": 3.2,
-											"base": 13,
-											"height": 9
+											"radius": 4.5,
+											"base": 4.5,
+											"height": 8.5
 										}
 									}
 								}
@@ -151,7 +157,7 @@
 						}
 					}
 				},
-				"fir": {
+				"broad_d": {
 					"properties": {
 						"meta": {
 							"data": {
@@ -174,88 +180,44 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/fire_fir.bin",
+									"table": "assets/resources/scatter/tide_broad_d.bin",
 									"chunk": 256,
 									"lods": [
 										{
 											"source": [
-												"Assets/Models/Trees/fir_lod0.glb"
+												"assets/resources/models/Flora/smalltree_lod0.glb"
 											],
-											"range": 170
+											"range": 90
 										},
 										{
 											"source": [
-												"Assets/Models/Trees/fir_lod1.glb"
+												"assets/resources/models/Flora/smalltree_lod1.glb"
+											],
+											"range": 300
+										},
+										{
+											"source": [
+												"assets/resources/models/Flora/smalltree_lod2.glb"
 											],
 											"range": 800
 										},
 										{
 											"source": [
-												"Assets/Models/Trees/fir_lod2.glb"
+												"assets/resources/models/Flora/smalltree_lod3.glb"
 											],
-											"range": 3000,
+											"range": 2200,
 											"merge": 4
 										}
 									],
 									"collide": {
-										"radius": 0.55,
-										"height": 17,
+										"radius": 0.35,
+										"height": 8,
 										"crown": {
-											"radius": 3.6,
-											"base": 6,
-											"height": 11
+											"radius": 2.2,
+											"base": 2.5,
+											"height": 5.5
 										}
 									}
-								}
-							}
-						}
-					}
-				},
-				"boulder_c": {
-					"properties": {
-						"meta": {
-							"data": {
-								"position": [
-									0,
-									0,
-									0
-								]
-							},
-							"tags": [
-								"solid"
-							]
-						}
-					},
-					"utilities": {
-						"scatter": {
-							"properties": {
-								"tags": [
-									"scatter",
-									"telos-ace"
-								],
-								"data": {
-									"table": "Assets/Scatter/fire_boulder_c.bin",
-									"chunk": 256,
-									"lods": [
-										{
-											"source": [
-												"Assets/Models/boulder_c_lod0.glb"
-											],
-											"range": 500
-										},
-										{
-											"source": [
-												"Assets/Models/boulder_c_lod1.glb"
-											],
-											"range": 2600,
-											"merge": 4
-										}
-									],
-									"collide": {
-										"radius": 1.5,
-										"height": 1.4
-									},
-									"align": 1
 								}
 							}
 						}
@@ -284,18 +246,18 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/fire_boulder_b.bin",
+									"table": "assets/resources/scatter/tide_boulder_b.bin",
 									"chunk": 256,
 									"lods": [
 										{
 											"source": [
-												"Assets/Models/boulder_b_lod0.glb"
+												"assets/resources/models/boulder_b_lod0.glb"
 											],
 											"range": 500
 										},
 										{
 											"source": [
-												"Assets/Models/boulder_b_lod1.glb"
+												"assets/resources/models/boulder_b_lod1.glb"
 											],
 											"range": 2600,
 											"merge": 4
@@ -306,6 +268,278 @@
 										"height": 0.95
 									},
 									"align": 1
+								}
+							}
+						}
+					}
+				},
+				"boulder_c": {
+					"properties": {
+						"meta": {
+							"data": {
+								"position": [
+									0,
+									0,
+									0
+								]
+							},
+							"tags": [
+								"solid"
+							]
+						}
+					},
+					"utilities": {
+						"scatter": {
+							"properties": {
+								"tags": [
+									"scatter",
+									"telos-ace"
+								],
+								"data": {
+									"table": "assets/resources/scatter/tide_boulder_c.bin",
+									"chunk": 256,
+									"lods": [
+										{
+											"source": [
+												"assets/resources/models/boulder_c_lod0.glb"
+											],
+											"range": 500
+										},
+										{
+											"source": [
+												"assets/resources/models/boulder_c_lod1.glb"
+											],
+											"range": 2600,
+											"merge": 4
+										}
+									],
+									"collide": {
+										"radius": 1.5,
+										"height": 1.4
+									},
+									"align": 1
+								}
+							}
+						}
+					}
+				},
+				"shrub": {
+					"properties": {
+						"meta": {
+							"data": {
+								"position": [
+									0,
+									0,
+									0
+								]
+							}
+						}
+					},
+					"utilities": {
+						"scatter": {
+							"properties": {
+								"tags": [
+									"scatter",
+									"telos-ace"
+								],
+								"data": {
+									"table": "assets/resources/scatter/tide_shrub.bin",
+									"chunk": 96,
+									"lods": [
+										{
+											"source": [
+												"assets/resources/models/Flora/shrub2.glb"
+											],
+											"range": 130
+										}
+									],
+									"align": 0.8
+								}
+							}
+						}
+					}
+				},
+				"flower_b": {
+					"properties": {
+						"meta": {
+							"data": {
+								"position": [
+									0,
+									0,
+									0
+								]
+							}
+						}
+					},
+					"utilities": {
+						"scatter": {
+							"properties": {
+								"tags": [
+									"scatter",
+									"telos-ace"
+								],
+								"data": {
+									"table": "assets/resources/scatter/tide_flower_b.bin",
+									"chunk": 64,
+									"lods": [
+										{
+											"source": [
+												"assets/resources/models/Flora/flower_b.glb"
+											],
+											"range": 75
+										}
+									],
+									"align": 0.9
+								}
+							}
+						}
+					}
+				},
+				"flower_a": {
+					"properties": {
+						"meta": {
+							"data": {
+								"position": [
+									0,
+									0,
+									0
+								]
+							}
+						}
+					},
+					"utilities": {
+						"scatter": {
+							"properties": {
+								"tags": [
+									"scatter",
+									"telos-ace"
+								],
+								"data": {
+									"table": "assets/resources/scatter/tide_flower_a.bin",
+									"chunk": 64,
+									"lods": [
+										{
+											"source": [
+												"assets/resources/models/Flora/flower_a.glb"
+											],
+											"range": 90
+										}
+									],
+									"align": 0.9
+								}
+							}
+						}
+					}
+				},
+				"flower_c": {
+					"properties": {
+						"meta": {
+							"data": {
+								"position": [
+									0,
+									0,
+									0
+								]
+							}
+						}
+					},
+					"utilities": {
+						"scatter": {
+							"properties": {
+								"tags": [
+									"scatter",
+									"telos-ace"
+								],
+								"data": {
+									"table": "assets/resources/scatter/tide_flower_c.bin",
+									"chunk": 64,
+									"lods": [
+										{
+											"source": [
+												"assets/resources/models/Flora/flower_c.glb"
+											],
+											"range": 90
+										}
+									],
+									"align": 0.9
+								}
+							}
+						}
+					}
+				},
+				"bush": {
+					"properties": {
+						"meta": {
+							"data": {
+								"position": [
+									0,
+									0,
+									0
+								]
+							}
+						}
+					},
+					"utilities": {
+						"scatter": {
+							"properties": {
+								"tags": [
+									"scatter",
+									"telos-ace"
+								],
+								"data": {
+									"table": "assets/resources/scatter/tide_bush.bin",
+									"chunk": 128,
+									"lods": [
+										{
+											"source": [
+												"assets/resources/models/Flora/bush_lod0.glb"
+											],
+											"range": 90
+										},
+										{
+											"source": [
+												"assets/resources/models/Flora/bush_lod1.glb"
+											],
+											"range": 360
+										}
+									],
+									"align": 0.8
+								}
+							}
+						}
+					}
+				},
+				"fern": {
+					"properties": {
+						"meta": {
+							"data": {
+								"position": [
+									0,
+									0,
+									0
+								]
+							}
+						}
+					},
+					"utilities": {
+						"scatter": {
+							"properties": {
+								"tags": [
+									"scatter",
+									"telos-ace"
+								],
+								"data": {
+									"table": "assets/resources/scatter/tide_fern.bin",
+									"chunk": 64,
+									"lods": [
+										{
+											"source": [
+												"assets/resources/models/Flora/fern.glb"
+											],
+											"range": 90
+										}
+									],
+									"align": 0.9
 								}
 							}
 						}
@@ -334,24 +568,24 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/fire_mossrock0.bin",
+									"table": "assets/resources/scatter/tide_mossrock0.bin",
 									"chunk": 128,
 									"lods": [
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a0_lod0m.glb"
+												"assets/resources/models/Flora/mossrock_a0_lod0m.glb"
 											],
 											"range": 110
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a0_lod1.glb"
+												"assets/resources/models/Flora/mossrock_a0_lod1.glb"
 											],
 											"range": 260
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a0_lod2.glb"
+												"assets/resources/models/Flora/mossrock_a0_lod2.glb"
 											],
 											"range": 800,
 											"merge": 4
@@ -391,24 +625,24 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/fire_mossrock1.bin",
+									"table": "assets/resources/scatter/tide_mossrock1.bin",
 									"chunk": 128,
 									"lods": [
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a1_lod0m.glb"
+												"assets/resources/models/Flora/mossrock_a1_lod0m.glb"
 											],
 											"range": 110
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a1_lod1.glb"
+												"assets/resources/models/Flora/mossrock_a1_lod1.glb"
 											],
 											"range": 260
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a1_lod2.glb"
+												"assets/resources/models/Flora/mossrock_a1_lod2.glb"
 											],
 											"range": 800,
 											"merge": 4
@@ -448,24 +682,24 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/fire_mossrock2.bin",
+									"table": "assets/resources/scatter/tide_mossrock2.bin",
 									"chunk": 128,
 									"lods": [
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a2_lod0m.glb"
+												"assets/resources/models/Flora/mossrock_a2_lod0m.glb"
 											],
 											"range": 110
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a2_lod1.glb"
+												"assets/resources/models/Flora/mossrock_a2_lod1.glb"
 											],
 											"range": 260
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a2_lod2.glb"
+												"assets/resources/models/Flora/mossrock_a2_lod2.glb"
 											],
 											"range": 800,
 											"merge": 4
@@ -505,24 +739,24 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/fire_mossrock3.bin",
+									"table": "assets/resources/scatter/tide_mossrock3.bin",
 									"chunk": 128,
 									"lods": [
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a3_lod0m.glb"
+												"assets/resources/models/Flora/mossrock_a3_lod0m.glb"
 											],
 											"range": 110
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a3_lod1.glb"
+												"assets/resources/models/Flora/mossrock_a3_lod1.glb"
 											],
 											"range": 260
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a3_lod2.glb"
+												"assets/resources/models/Flora/mossrock_a3_lod2.glb"
 											],
 											"range": 800,
 											"merge": 4
@@ -562,24 +796,24 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/fire_mossrock4.bin",
+									"table": "assets/resources/scatter/tide_mossrock4.bin",
 									"chunk": 128,
 									"lods": [
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a4_lod0m.glb"
+												"assets/resources/models/Flora/mossrock_a4_lod0m.glb"
 											],
 											"range": 110
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a4_lod1.glb"
+												"assets/resources/models/Flora/mossrock_a4_lod1.glb"
 											],
 											"range": 260
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a4_lod2.glb"
+												"assets/resources/models/Flora/mossrock_a4_lod2.glb"
 											],
 											"range": 800,
 											"merge": 4
@@ -619,24 +853,24 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/fire_mossrock5.bin",
+									"table": "assets/resources/scatter/tide_mossrock5.bin",
 									"chunk": 128,
 									"lods": [
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a5_lod0m.glb"
+												"assets/resources/models/Flora/mossrock_a5_lod0m.glb"
 											],
 											"range": 110
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a5_lod1.glb"
+												"assets/resources/models/Flora/mossrock_a5_lod1.glb"
 											],
 											"range": 260
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/mossrock_a5_lod2.glb"
+												"assets/resources/models/Flora/mossrock_a5_lod2.glb"
 											],
 											"range": 800,
 											"merge": 4
@@ -648,192 +882,6 @@
 										"height": 1.09
 									},
 									"align": 1
-								}
-							}
-						}
-					}
-				},
-				"shrub": {
-					"properties": {
-						"meta": {
-							"data": {
-								"position": [
-									0,
-									0,
-									0
-								]
-							}
-						}
-					},
-					"utilities": {
-						"scatter": {
-							"properties": {
-								"tags": [
-									"scatter",
-									"telos-ace"
-								],
-								"data": {
-									"table": "Assets/Scatter/fire_shrub.bin",
-									"chunk": 96,
-									"lods": [
-										{
-											"source": [
-												"Assets/Models/Flora/shrub2.glb"
-											],
-											"range": 130
-										}
-									],
-									"align": 0.8
-								}
-							}
-						}
-					}
-				},
-				"fern": {
-					"properties": {
-						"meta": {
-							"data": {
-								"position": [
-									0,
-									0,
-									0
-								]
-							}
-						}
-					},
-					"utilities": {
-						"scatter": {
-							"properties": {
-								"tags": [
-									"scatter",
-									"telos-ace"
-								],
-								"data": {
-									"table": "Assets/Scatter/fire_fern.bin",
-									"chunk": 64,
-									"lods": [
-										{
-											"source": [
-												"Assets/Models/Flora/fern.glb"
-											],
-											"range": 90
-										}
-									],
-									"align": 0.9
-								}
-							}
-						}
-					}
-				},
-				"bush": {
-					"properties": {
-						"meta": {
-							"data": {
-								"position": [
-									0,
-									0,
-									0
-								]
-							}
-						}
-					},
-					"utilities": {
-						"scatter": {
-							"properties": {
-								"tags": [
-									"scatter",
-									"telos-ace"
-								],
-								"data": {
-									"table": "Assets/Scatter/fire_bush.bin",
-									"chunk": 128,
-									"lods": [
-										{
-											"source": [
-												"Assets/Models/Flora/bush_lod0.glb"
-											],
-											"range": 90
-										},
-										{
-											"source": [
-												"Assets/Models/Flora/bush_lod1.glb"
-											],
-											"range": 360
-										}
-									],
-									"align": 0.8
-								}
-							}
-						}
-					}
-				},
-				"flower_c": {
-					"properties": {
-						"meta": {
-							"data": {
-								"position": [
-									0,
-									0,
-									0
-								]
-							}
-						}
-					},
-					"utilities": {
-						"scatter": {
-							"properties": {
-								"tags": [
-									"scatter",
-									"telos-ace"
-								],
-								"data": {
-									"table": "Assets/Scatter/fire_flower_c.bin",
-									"chunk": 64,
-									"lods": [
-										{
-											"source": [
-												"Assets/Models/Flora/flower_c.glb"
-											],
-											"range": 90
-										}
-									],
-									"align": 0.9
-								}
-							}
-						}
-					}
-				},
-				"flower_a": {
-					"properties": {
-						"meta": {
-							"data": {
-								"position": [
-									0,
-									0,
-									0
-								]
-							}
-						}
-					},
-					"utilities": {
-						"scatter": {
-							"properties": {
-								"tags": [
-									"scatter",
-									"telos-ace"
-								],
-								"data": {
-									"table": "Assets/Scatter/fire_flower_a.bin",
-									"chunk": 64,
-									"lods": [
-										{
-											"source": [
-												"Assets/Models/Flora/flower_a.glb"
-											],
-											"range": 90
-										}
-									],
-									"align": 0.9
 								}
 							}
 						}
@@ -859,7 +907,7 @@
 									"telos-ace"
 								],
 								"data": {
-									"table": "Assets/Scatter/fire_grass.bin",
+									"table": "assets/resources/scatter/tide_grass.bin",
 									"chunk": 64,
 									"sway": {
 										"amount": 0.12,
@@ -871,13 +919,13 @@
 									"lods": [
 										{
 											"source": [
-												"Assets/Models/Flora/grass_lod0.glb"
+												"assets/resources/models/Flora/grass_lod0.glb"
 											],
 											"range": 24
 										},
 										{
 											"source": [
-												"Assets/Models/Flora/grass_lod1.glb"
+												"assets/resources/models/Flora/grass_lod1.glb"
 											],
 											"range": 72
 										}
@@ -901,9 +949,9 @@
 						"meta": {
 							"data": {
 								"position": [
-									-13975.568,
-									450.077,
-									14818.442
+									14755.611,
+									18.026,
+									15863.968
 								],
 								"rotation": [
 									0,
@@ -920,7 +968,7 @@
 					"utilities": {
 						"mesh": {
 							"source": [
-								"Assets/Models/boulder_c_lod0.glb"
+								"assets/resources/models/boulder_c_lod0.glb"
 							],
 							"properties": {
 								"tags": [
@@ -943,9 +991,9 @@
 						"meta": {
 							"data": {
 								"position": [
-									-13981.183,
-									450.077,
-									14833.869
+									14749.996,
+									18.026,
+									15879.395
 								],
 								"rotation": [
 									0,
@@ -962,7 +1010,7 @@
 					"utilities": {
 						"mesh": {
 							"source": [
-								"Assets/Models/boulder_c_lod0.glb"
+								"assets/resources/models/boulder_c_lod0.glb"
 							],
 							"properties": {
 								"tags": [
@@ -985,9 +1033,9 @@
 						"meta": {
 							"data": {
 								"position": [
-									-13995.401,
-									450.077,
-									14842.077
+									14735.778,
+									18.026,
+									15887.604
 								],
 								"rotation": [
 									0,
@@ -1004,7 +1052,7 @@
 					"utilities": {
 						"mesh": {
 							"source": [
-								"Assets/Models/boulder_c_lod0.glb"
+								"assets/resources/models/boulder_c_lod0.glb"
 							],
 							"properties": {
 								"tags": [
@@ -1027,9 +1075,9 @@
 						"meta": {
 							"data": {
 								"position": [
-									-14011.568,
-									450.077,
-									14839.227
+									14719.611,
+									18.026,
+									15884.753
 								],
 								"rotation": [
 									0,
@@ -1046,7 +1094,7 @@
 					"utilities": {
 						"mesh": {
 							"source": [
-								"Assets/Models/boulder_c_lod0.glb"
+								"assets/resources/models/boulder_c_lod0.glb"
 							],
 							"properties": {
 								"tags": [
@@ -1069,9 +1117,9 @@
 						"meta": {
 							"data": {
 								"position": [
-									-14022.121,
-									450.077,
-									14826.651
+									14709.058,
+									18.026,
+									15872.177
 								],
 								"rotation": [
 									0,
@@ -1088,7 +1136,7 @@
 					"utilities": {
 						"mesh": {
 							"source": [
-								"Assets/Models/boulder_c_lod0.glb"
+								"assets/resources/models/boulder_c_lod0.glb"
 							],
 							"properties": {
 								"tags": [
@@ -1111,9 +1159,9 @@
 						"meta": {
 							"data": {
 								"position": [
-									-14022.121,
-									450.077,
-									14810.234
+									14709.058,
+									18.026,
+									15855.76
 								],
 								"rotation": [
 									0,
@@ -1130,7 +1178,7 @@
 					"utilities": {
 						"mesh": {
 							"source": [
-								"Assets/Models/boulder_c_lod0.glb"
+								"assets/resources/models/boulder_c_lod0.glb"
 							],
 							"properties": {
 								"tags": [
@@ -1153,9 +1201,9 @@
 						"meta": {
 							"data": {
 								"position": [
-									-14011.568,
-									450.077,
-									14797.657
+									14719.611,
+									18.026,
+									15843.184
 								],
 								"rotation": [
 									0,
@@ -1172,7 +1220,7 @@
 					"utilities": {
 						"mesh": {
 							"source": [
-								"Assets/Models/boulder_c_lod0.glb"
+								"assets/resources/models/boulder_c_lod0.glb"
 							],
 							"properties": {
 								"tags": [
@@ -1195,9 +1243,9 @@
 						"meta": {
 							"data": {
 								"position": [
-									-13995.401,
-									450.077,
-									14794.807
+									14735.778,
+									18.026,
+									15840.333
 								],
 								"rotation": [
 									0,
@@ -1214,7 +1262,7 @@
 					"utilities": {
 						"mesh": {
 							"source": [
-								"Assets/Models/boulder_c_lod0.glb"
+								"assets/resources/models/boulder_c_lod0.glb"
 							],
 							"properties": {
 								"tags": [
@@ -1237,9 +1285,9 @@
 						"meta": {
 							"data": {
 								"position": [
-									-13981.183,
-									450.077,
-									14803.015
+									14749.996,
+									18.026,
+									15848.541
 								],
 								"rotation": [
 									0,
@@ -1256,7 +1304,7 @@
 					"utilities": {
 						"mesh": {
 							"source": [
-								"Assets/Models/boulder_c_lod0.glb"
+								"assets/resources/models/boulder_c_lod0.glb"
 							],
 							"properties": {
 								"tags": [

@@ -9,10 +9,10 @@ services:
       - path: /*
         name: X-Content-Type-Options
         value: nosniff
-      - path: /Assets/*
+      - path: /assets/*
         name: Cache-Control
         value: public, max-age=86400
-      - path: /Engine/*
+      - path: /scripts/*
         name: Cache-Control
         value: public, max-age=3600
       - path: /*.json

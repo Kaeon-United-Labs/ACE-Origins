@@ -23,7 +23,7 @@
       "utilities": {
         "ground": {
           "source": [
-            "Assets/Terrain/crater_height.png"
+            "assets/resources/terrain/crater_height.png"
           ],
           "properties": {
             "tags": [
@@ -68,8 +68,8 @@
                 }
               ],
               "layers": {
-                "splat": "Assets/Terrain/crater_splat.png",
-                "forest": "Assets/Terrain/crater_forest.png"
+                "splat": "assets/resources/terrain/crater_splat.png",
+                "forest": "assets/resources/terrain/crater_forest.png"
               }
             }
           }
@@ -106,30 +106,30 @@
                   "telos-ace"
                 ],
                 "data": {
-                  "table": "Assets/Scatter/crater_broad_d.bin",
+                  "table": "assets/resources/scatter/crater_broad_d.bin",
                   "chunk": 256,
                   "lods": [
                     {
                       "source": [
-                        "Assets/Models/Flora/smalltree_lod0.glb"
+                        "assets/resources/models/Flora/smalltree_lod0.glb"
                       ],
                       "range": 90
                     },
                     {
                       "source": [
-                        "Assets/Models/Flora/smalltree_lod1.glb"
+                        "assets/resources/models/Flora/smalltree_lod1.glb"
                       ],
                       "range": 300
                     },
                     {
                       "source": [
-                        "Assets/Models/Flora/smalltree_lod2.glb"
+                        "assets/resources/models/Flora/smalltree_lod2.glb"
                       ],
                       "range": 800
                     },
                     {
                       "source": [
-                        "Assets/Models/Flora/smalltree_lod3.glb"
+                        "assets/resources/models/Flora/smalltree_lod3.glb"
                       ],
                       "range": 2200,
                       "merge": 4
@@ -173,30 +173,30 @@
                   "telos-ace"
                 ],
                 "data": {
-                  "table": "Assets/Scatter/crater_broad_j.bin",
+                  "table": "assets/resources/scatter/crater_broad_j.bin",
                   "chunk": 256,
                   "lods": [
                     {
                       "source": [
-                        "Assets/Models/Flora/jacaranda_lod0.glb"
+                        "assets/resources/models/Flora/jacaranda_lod0.glb"
                       ],
                       "range": 120
                     },
                     {
                       "source": [
-                        "Assets/Models/Flora/jacaranda_lod1.glb"
+                        "assets/resources/models/Flora/jacaranda_lod1.glb"
                       ],
                       "range": 360
                     },
                     {
                       "source": [
-                        "Assets/Models/Flora/jacaranda_lod2.glb"
+                        "assets/resources/models/Flora/jacaranda_lod2.glb"
                       ],
                       "range": 900
                     },
                     {
                       "source": [
-                        "Assets/Models/Flora/jacaranda_lod3.glb"
+                        "assets/resources/models/Flora/jacaranda_lod3.glb"
                       ],
                       "range": 2400,
                       "merge": 4
@@ -237,12 +237,12 @@
                   "telos-ace"
                 ],
                 "data": {
-                  "table": "Assets/Scatter/crater_fern.bin",
+                  "table": "assets/resources/scatter/crater_fern.bin",
                   "chunk": 64,
                   "lods": [
                     {
                       "source": [
-                        "Assets/Models/Flora/fern.glb"
+                        "assets/resources/models/Flora/fern.glb"
                       ],
                       "range": 90
                     }
@@ -273,18 +273,18 @@
                   "telos-ace"
                 ],
                 "data": {
-                  "table": "Assets/Scatter/crater_bush.bin",
+                  "table": "assets/resources/scatter/crater_bush.bin",
                   "chunk": 128,
                   "lods": [
                     {
                       "source": [
-                        "Assets/Models/Flora/bush_lod0.glb"
+                        "assets/resources/models/Flora/bush_lod0.glb"
                       ],
                       "range": 90
                     },
                     {
                       "source": [
-                        "Assets/Models/Flora/bush_lod1.glb"
+                        "assets/resources/models/Flora/bush_lod1.glb"
                       ],
                       "range": 360
                     }
@@ -315,12 +315,12 @@
                   "telos-ace"
                 ],
                 "data": {
-                  "table": "Assets/Scatter/crater_shrub.bin",
+                  "table": "assets/resources/scatter/crater_shrub.bin",
                   "chunk": 96,
                   "lods": [
                     {
                       "source": [
-                        "Assets/Models/Flora/shrub2.glb"
+                        "assets/resources/models/Flora/shrub2.glb"
                       ],
                       "range": 130
                     }
@@ -351,12 +351,12 @@
                   "telos-ace"
                 ],
                 "data": {
-                  "table": "Assets/Scatter/crater_flower_a.bin",
+                  "table": "assets/resources/scatter/crater_flower_a.bin",
                   "chunk": 64,
                   "lods": [
                     {
                       "source": [
-                        "Assets/Models/Flora/flower_a.glb"
+                        "assets/resources/models/Flora/flower_a.glb"
                       ],
                       "range": 90
                     }
@@ -387,12 +387,12 @@
                   "telos-ace"
                 ],
                 "data": {
-                  "table": "Assets/Scatter/crater_flower_c.bin",
+                  "table": "assets/resources/scatter/crater_flower_c.bin",
                   "chunk": 64,
                   "lods": [
                     {
                       "source": [
-                        "Assets/Models/Flora/flower_c.glb"
+                        "assets/resources/models/Flora/flower_c.glb"
                       ],
                       "range": 90
                     }
@@ -426,24 +426,24 @@
                   "telos-ace"
                 ],
                 "data": {
-                  "table": "Assets/Scatter/crater_mossrock0.bin",
+                  "table": "assets/resources/scatter/crater_mossrock0.bin",
                   "chunk": 128,
                   "lods": [
                     {
                       "source": [
-                        "Assets/Models/Flora/mossrock_a0_lod0m.glb"
+                        "assets/resources/models/Flora/mossrock_a0_lod0m.glb"
                       ],
                       "range": 110
                     },
                     {
                       "source": [
-                        "Assets/Models/Flora/mossrock_a0_lod1.glb"
+                        "assets/resources/models/Flora/mossrock_a0_lod1.glb"
                       ],
                       "range": 260
                     },
                     {
                       "source": [
-                        "Assets/Models/Flora/mossrock_a0_lod2.glb"
+                        "assets/resources/models/Flora/mossrock_a0_lod2.glb"
                       ],
                       "range": 800,
                       "merge": 4
@@ -483,24 +483,24 @@
                   "telos-ace"
                 ],
                 "data": {
-                  "table": "Assets/Scatter/crater_mossrock1.bin",
+                  "table": "assets/resources/scatter/crater_mossrock1.bin",
                   "chunk": 128,
                   "lods": [
                     {
                       "source": [
-                        "Assets/Models/Flora/mossrock_a1_lod0m.glb"
+                        "assets/resources/models/Flora/mossrock_a1_lod0m.glb"
                       ],
                       "range": 110
                     },
                     {
                       "source": [
-                        "Assets/Models/Flora/mossrock_a1_lod1.glb"
+                        "assets/resources/models/Flora/mossrock_a1_lod1.glb"
                       ],
                       "range": 260
                     },
                     {
                       "source": [
-                        "Assets/Models/Flora/mossrock_a1_lod2.glb"
+                        "assets/resources/models/Flora/mossrock_a1_lod2.glb"
                       ],
                       "range": 800,
                       "merge": 4
@@ -540,24 +540,24 @@
                   "telos-ace"
                 ],
                 "data": {
-                  "table": "Assets/Scatter/crater_mossrock2.bin",
+                  "table": "assets/resources/scatter/crater_mossrock2.bin",
                   "chunk": 128,
                   "lods": [
                     {
                       "source": [
-                        "Assets/Models/Flora/mossrock_a2_lod0m.glb"
+                        "assets/resources/models/Flora/mossrock_a2_lod0m.glb"
                       ],
                       "range": 110
                     },
                     {
                       "source": [
-                        "Assets/Models/Flora/mossrock_a2_lod1.glb"
+                        "assets/resources/models/Flora/mossrock_a2_lod1.glb"
                       ],
                       "range": 260
                     },
                     {
                       "source": [
-                        "Assets/Models/Flora/mossrock_a2_lod2.glb"
+                        "assets/resources/models/Flora/mossrock_a2_lod2.glb"
                       ],
                       "range": 800,
                       "merge": 4
@@ -597,24 +597,24 @@
                   "telos-ace"
                 ],
                 "data": {
-                  "table": "Assets/Scatter/crater_mossrock3.bin",
+                  "table": "assets/resources/scatter/crater_mossrock3.bin",
                   "chunk": 128,
                   "lods": [
                     {
                       "source": [
-                        "Assets/Models/Flora/mossrock_a3_lod0m.glb"
+                        "assets/resources/models/Flora/mossrock_a3_lod0m.glb"
                       ],
                       "range": 110
                     },
                     {
                       "source": [
-                        "Assets/Models/Flora/mossrock_a3_lod1.glb"
+                        "assets/resources/models/Flora/mossrock_a3_lod1.glb"
                       ],
                       "range": 260
                     },
                     {
                       "source": [
-                        "Assets/Models/Flora/mossrock_a3_lod2.glb"
+                        "assets/resources/models/Flora/mossrock_a3_lod2.glb"
                       ],
                       "range": 800,
                       "merge": 4
@@ -654,24 +654,24 @@
                   "telos-ace"
                 ],
                 "data": {
-                  "table": "Assets/Scatter/crater_mossrock4.bin",
+                  "table": "assets/resources/scatter/crater_mossrock4.bin",
                   "chunk": 128,
                   "lods": [
                     {
                       "source": [
-                        "Assets/Models/Flora/mossrock_a4_lod0m.glb"
+                        "assets/resources/models/Flora/mossrock_a4_lod0m.glb"
                       ],
                       "range": 110
                     },
                     {
                       "source": [
-                        "Assets/Models/Flora/mossrock_a4_lod1.glb"
+                        "assets/resources/models/Flora/mossrock_a4_lod1.glb"
                       ],
                       "range": 260
                     },
                     {
                       "source": [
-                        "Assets/Models/Flora/mossrock_a4_lod2.glb"
+                        "assets/resources/models/Flora/mossrock_a4_lod2.glb"
                       ],
                       "range": 800,
                       "merge": 4
@@ -711,24 +711,24 @@
                   "telos-ace"
                 ],
                 "data": {
-                  "table": "Assets/Scatter/crater_mossrock5.bin",
+                  "table": "assets/resources/scatter/crater_mossrock5.bin",
                   "chunk": 128,
                   "lods": [
                     {
                       "source": [
-                        "Assets/Models/Flora/mossrock_a5_lod0m.glb"
+                        "assets/resources/models/Flora/mossrock_a5_lod0m.glb"
                       ],
                       "range": 110
                     },
                     {
                       "source": [
-                        "Assets/Models/Flora/mossrock_a5_lod1.glb"
+                        "assets/resources/models/Flora/mossrock_a5_lod1.glb"
                       ],
                       "range": 260
                     },
                     {
                       "source": [
-                        "Assets/Models/Flora/mossrock_a5_lod2.glb"
+                        "assets/resources/models/Flora/mossrock_a5_lod2.glb"
                       ],
                       "range": 800,
                       "merge": 4
@@ -768,18 +768,18 @@
                   "telos-ace"
                 ],
                 "data": {
-                  "table": "Assets/Scatter/crater_boulder_b.bin",
+                  "table": "assets/resources/scatter/crater_boulder_b.bin",
                   "chunk": 256,
                   "lods": [
                     {
                       "source": [
-                        "Assets/Models/boulder_b_lod0.glb"
+                        "assets/resources/models/boulder_b_lod0.glb"
                       ],
                       "range": 500
                     },
                     {
                       "source": [
-                        "Assets/Models/boulder_b_lod1.glb"
+                        "assets/resources/models/boulder_b_lod1.glb"
                       ],
                       "range": 2600,
                       "merge": 4
@@ -818,18 +818,18 @@
                   "telos-ace"
                 ],
                 "data": {
-                  "table": "Assets/Scatter/crater_boulder_c.bin",
+                  "table": "assets/resources/scatter/crater_boulder_c.bin",
                   "chunk": 256,
                   "lods": [
                     {
                       "source": [
-                        "Assets/Models/boulder_c_lod0.glb"
+                        "assets/resources/models/boulder_c_lod0.glb"
                       ],
                       "range": 500
                     },
                     {
                       "source": [
-                        "Assets/Models/boulder_c_lod1.glb"
+                        "assets/resources/models/boulder_c_lod1.glb"
                       ],
                       "range": 2600,
                       "merge": 4
@@ -865,7 +865,7 @@
                   "telos-ace"
                 ],
                 "data": {
-                  "table": "Assets/Scatter/crater_grass.bin",
+                  "table": "assets/resources/scatter/crater_grass.bin",
                   "chunk": 64,
                   "sway": {
                     "amount": 0.12,
@@ -877,13 +877,13 @@
                   "lods": [
                     {
                       "source": [
-                        "Assets/Models/Flora/grass_lod0.glb"
+                        "assets/resources/models/Flora/grass_lod0.glb"
                       ],
                       "range": 24
                     },
                     {
                       "source": [
-                        "Assets/Models/Flora/grass_lod1.glb"
+                        "assets/resources/models/Flora/grass_lod1.glb"
                       ],
                       "range": 72
                     }

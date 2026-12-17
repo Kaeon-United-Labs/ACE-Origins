@@ -66,8 +66,8 @@
          "roughness": 0.1,
          "side": "double",
          "maps": {
-          "base": "Assets/Textures/cave_0.png",
-          "emissive": "Assets/Textures/cave_0_e.png"
+          "base": "assets/resources/textures/cave_0.png",
+          "emissive": "assets/resources/textures/cave_0_e.png"
          }
         }
        }
@@ -122,8 +122,8 @@
          "roughness": 0.16,
          "side": "double",
          "maps": {
-          "base": "Assets/Textures/cave_1.png",
-          "emissive": "Assets/Textures/cave_1_e.png"
+          "base": "assets/resources/textures/cave_1.png",
+          "emissive": "assets/resources/textures/cave_1_e.png"
          }
         }
        }
@@ -178,8 +178,8 @@
          "roughness": 0.21,
          "side": "double",
          "maps": {
-          "base": "Assets/Textures/cave_2.png",
-          "emissive": "Assets/Textures/cave_2_e.png"
+          "base": "assets/resources/textures/cave_2.png",
+          "emissive": "assets/resources/textures/cave_2_e.png"
          }
         }
        }
@@ -234,8 +234,8 @@
          "roughness": 0.27,
          "side": "double",
          "maps": {
-          "base": "Assets/Textures/cave_3.png",
-          "emissive": "Assets/Textures/cave_3_e.png"
+          "base": "assets/resources/textures/cave_3.png",
+          "emissive": "assets/resources/textures/cave_3_e.png"
          }
         }
        }
@@ -290,8 +290,8 @@
          "roughness": 0.32,
          "side": "double",
          "maps": {
-          "base": "Assets/Textures/cave_4.png",
-          "emissive": "Assets/Textures/cave_4_e.png"
+          "base": "assets/resources/textures/cave_4.png",
+          "emissive": "assets/resources/textures/cave_4_e.png"
          }
         }
        }
@@ -346,8 +346,8 @@
          "roughness": 0.38,
          "side": "double",
          "maps": {
-          "base": "Assets/Textures/cave_5.png",
-          "emissive": "Assets/Textures/cave_5_e.png"
+          "base": "assets/resources/textures/cave_5.png",
+          "emissive": "assets/resources/textures/cave_5_e.png"
          }
         }
        }
@@ -474,8 +474,8 @@
        "metallic": 0,
        "roughness": 0.3,
        "maps": {
-        "base": "Assets/Textures/cave_4.png",
-        "emissive": "Assets/Textures/cave_4_e.png"
+        "base": "assets/resources/textures/cave_4.png",
+        "emissive": "assets/resources/textures/cave_4_e.png"
        }
       }
      }

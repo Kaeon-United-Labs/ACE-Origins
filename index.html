@@ -15,24 +15,15 @@
 
 		<script src="https://cdn.babylonjs.com/v7.54.3/babylon.js"></script>
 		<script src="https://cdn.babylonjs.com/v7.54.3/loaders/babylonjs.loaders.min.js"></script>
-		<script src="Engine/ace.js"></script>
-		<script src="Engine/aceHavok.js"></script>
-		<script src="Engine/aceOperators.js"></script>
-		<script src="Engine/aceSpace.js"></script>
-		<script src="Engine/aceWorld.js"></script>
+		<script src="scripts/ace.js"></script>
+		<script src="scripts/aceHavok.js"></script>
+		<script src="scripts/aceOperators.js"></script>
+		<script src="scripts/aceSpace.js"></script>
+		<script src="scripts/aceWorld.js"></script>
 
 		<script>
 
-			/* A package that the document names by a location (ACE Liberty 2.7) is a file beside the page. */
-			ace.resolve = location => fetch(location).then(response => {
-
-				if(!response.ok)
-					throw new Error("HTTP " + response.status);
-
-				return response.json();
-			});
-
-			fetch("ACE Origins.json").then(response => response.json()).then(scene => {
+			fetch("game.json").then(response => response.json()).then(scene => {
 				ace.run("#stage", scene);
 			});
 
